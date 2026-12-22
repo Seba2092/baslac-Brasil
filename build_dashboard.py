@@ -134,6 +134,22 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .brand-logo-wrap img { height: 40px; width: auto; display: block; }
     .brand-title h1 { font-size: 1.18rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); }
     .brand-title p { font-size: 0.8rem; color: var(--muted); }
+    .header-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+    .agency-corner-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .agency-corner-logo img {
+      height: 19px;
+      width: auto;
+      display: block;
+    }
     .status-pills { display: flex; flex-wrap: wrap; gap: 8px; }
     .pill {
       display: inline-flex; align-items: center; gap: 6px;
@@ -465,7 +481,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <p id="hdrSub">Instagram (@baslac.brasil) · Facebook (@baslacbrasil) · Meta Ads · Cortes Mensais Comparativos</p>
         </div>
       </div>
-      <div class="status-pills" id="statusPills"></div>
+      <div class="header-right">
+        <div class="agency-corner-logo" title="Freehub">
+          <img src="assets/freehub-logo-color.png" alt="Freehub" />
+        </div>
+        <div class="status-pills" id="statusPills"></div>
+      </div>
     </div>
     <div class="print-meta" id="printMeta">—</div>
   </header>

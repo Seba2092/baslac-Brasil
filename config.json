@@ -1,0 +1,29 @@
+{
+  "client_name": "baslac Brasil",
+  "client_short": "baslac-br",
+  "brand_colors": {
+    "primary": "#0089CF",
+    "primary_dark": "#00669E",
+    "bg_dark": "#FFFFFF",
+    "surface": "#F8FAFC",
+    "accent": "#0089CF"
+  },
+  "meta": {
+    "graph_version": "v21.0",
+    "page_id": "104332378945263",
+    "page_name": "baslac (@baslacbrasil)",
+    "ig_id": "17841453657247193",
+    "ig_username": "baslac.brasil",
+    "ad_account_id": "act_1055775356819653",
+    "ad_account_name": "Glasurit LATAM",
+    "ad_campaign_filter": "baslac",
+    "ad_currency": "USD"
+  },
+  "channels": {
+    "instagram_organic": true,
+    "facebook_organic": true,
+    "meta_ads": true,
+    "google_ads": false
+  },
+  "default_first_month": "2026-11"
+}

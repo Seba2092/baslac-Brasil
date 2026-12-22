@@ -1,0 +1,1994 @@
+{
+  "month": "2026-11",
+  "start_date": "2026-11-01",
+  "end_date": "2026-11-30",
+  "fetched_at": "2026-12-22T18:21:37.124734+00:00",
+  "client": "baslac Brasil",
+  "instagram": {
+    "account": {
+      "id": "17841453657247193",
+      "username": "baslac.brasil",
+      "name": "baslac Brasil",
+      "followers_snapshot_live": 1497,
+      "follows_count": 37,
+      "media_count_total": 93
+    },
+    "summary": {
+      "views": 7191,
+      "reach": 18012,
+      "accounts_engaged": 123,
+      "total_interactions": 288,
+      "likes": 233,
+      "comments": 7,
+      "shares": 19,
+      "saves": 5,
+      "profile_views": 472,
+      "profile_links_taps": 0,
+      "new_followers": 84,
+      "unfollows": 11,
+      "net_followers": 73,
+      "posts_count": 10,
+      "reels_count": 3,
+      "engagement_rate_posts": 7.65,
+      "engagement_rate_reels": 6.71,
+      "avg_daily_reach": 784.2
+    },
+    "breakdowns": {
+      "views_by_type": {
+        "POST": 1188,
+        "IGTV": 11,
+        "STORY": 974,
+        "AD": 1344,
+        "REEL": 1728,
+        "CAROUSEL_CONTAINER": 1946
+      },
+      "views_by_follow": {
+        "FOLLOWER": 3665,
+        "NON_FOLLOWER": 3526
+      },
+      "reach_by_type": {
+        "AD": 16598,
+        "STORY": 291,
+        "POST": 474,
+        "REEL": 982,
+        "CAROUSEL_CONTAINER": 631,
+        "IGTV": 8
+      },
+      "reach_by_follow": {
+        "FOLLOWER": 460,
+        "NON_FOLLOWER": 17696
+      },
+      "interactions_by_type": {
+        "STORY": 62,
+        "POST": 117,
+        "IGTV": 2,
+        "REEL": 79,
+        "AD": 28
+      }
+    },
+    "daily_reach": [
+      {
+        "date": "2026-11-01",
+        "value": 4173
+      },
+      {
+        "date": "2026-11-02",
+        "value": 3847
+      },
+      {
+        "date": "2026-11-03",
+        "value": 3860
+      },
+      {
+        "date": "2026-11-04",
+        "value": 3192
+      },
+      {
+        "date": "2026-11-05",
+        "value": 4150
+      },
+      {
+        "date": "2026-11-06",
+        "value": 1799
+      },
+      {
+        "date": "2026-11-07",
+        "value": 298
+      },
+      {
+        "date": "2026-11-08",
+        "value": 147
+      },
+      {
+        "date": "2026-11-09",
+        "value": 25
+      },
+      {
+        "date": "2026-11-10",
+        "value": 235
+      },
+      {
+        "date": "2026-11-11",
+        "value": 174
+      },
+      {
+        "date": "2026-11-12",
+        "value": 31
+      },
+      {
+        "date": "2026-11-13",
+        "value": 129
+      },
+      {
+        "date": "2026-11-14",
+        "value": 85
+      },
+      {
+        "date": "2026-11-15",
+        "value": 18
+      },
+      {
+        "date": "2026-11-16",
+        "value": 7
+      },
+      {
+        "date": "2026-11-17",
+        "value": 126
+      },
+      {
+        "date": "2026-11-18",
+        "value": 68
+      },
+      {
+        "date": "2026-11-19",
+        "value": 8
+      },
+      {
+        "date": "2026-11-20",
+        "value": 268
+      },
+      {
+        "date": "2026-11-21",
+        "value": 181
+      },
+      {
+        "date": "2026-11-22",
+        "value": 32
+      },
+      {
+        "date": "2026-11-23",
+        "value": 22
+      },
+      {
+        "date": "2026-11-24",
+        "value": 42
+      },
+      {
+        "date": "2026-11-25",
+        "value": 102
+      },
+      {
+        "date": "2026-11-26",
+        "value": 16
+      },
+      {
+        "date": "2026-11-27",
+        "value": 82
+      },
+      {
+        "date": "2026-11-28",
+        "value": 59
+      },
+      {
+        "date": "2026-11-29",
+        "value": 26
+      },
+      {
+        "date": "2026-11-30",
+        "value": 323
+      }
+    ],
+    "daily_followers": [],
+    "daily_followers_note": "(#100) (follower_count) metric only supports querying data for the last 30 days excluding the current day",
+    "demographics": {
+      "gender": [
+        {
+          "label": "M",
+          "value": 1277
+        },
+        {
+          "label": "U",
+          "value": 150
+        },
+        {
+          "label": "F",
+          "value": 59
+        }
+      ],
+      "age": [
+        {
+          "label": "35-44",
+          "value": 466
+        },
+        {
+          "label": "25-34",
+          "value": 372
+        },
+        {
+          "label": "45-54",
+          "value": 366
+        },
+        {
+          "label": "55-64",
+          "value": 166
+        },
+        {
+          "label": "65+",
+          "value": 71
+        },
+        {
+          "label": "18-24",
+          "value": 42
+        },
+        {
+          "label": "13-17",
+          "value": 3
+        }
+      ],
+      "country": [
+        {
+          "label": "BR",
+          "value": 1370
+        },
+        {
+          "label": "AR",
+          "value": 35
+        },
+        {
+          "label": "CL",
+          "value": 7
+        },
+        {
+          "label": "VE",
+          "value": 5
+        },
+        {
+          "label": "IR",
+          "value": 4
+        },
+        {
+          "label": "ES",
+          "value": 4
+        },
+        {
+          "label": "PT",
+          "value": 3
+        },
+        {
+          "label": "JP",
+          "value": 3
+        },
+        {
+          "label": "SA",
+          "value": 3
+        },
+        {
+          "label": "GB",
+          "value": 3
+        },
+        {
+          "label": "CA",
+          "value": 3
+        },
+        {
+          "label": "US",
+          "value": 3
+        },
+        {
+          "label": "IT",
+          "value": 3
+        },
+        {
+          "label": "CN",
+          "value": 3
+        },
+        {
+          "label": "CO",
+          "value": 3
+        },
+        {
+          "label": "AT",
+          "value": 3
+        },
+        {
+          "label": "DE",
+          "value": 2
+        },
+        {
+          "label": "DO",
+          "value": 2
+        },
+        {
+          "label": "LY",
+          "value": 2
+        },
+        {
+          "label": "AE",
+          "value": 2
+        },
+        {
+          "label": "MX",
+          "value": 2
+        },
+        {
+          "label": "PA",
+          "value": 2
+        },
+        {
+          "label": "AU",
+          "value": 2
+        },
+        {
+          "label": "PL",
+          "value": 2
+        },
+        {
+          "label": "BE",
+          "value": 1
+        },
+        {
+          "label": "DK",
+          "value": 1
+        },
+        {
+          "label": "FR",
+          "value": 1
+        },
+        {
+          "label": "YE",
+          "value": 1
+        },
+        {
+          "label": "UA",
+          "value": 1
+        },
+        {
+          "label": "BO",
+          "value": 1
+        },
+        {
+          "label": "SE",
+          "value": 1
+        },
+        {
+          "label": "EC",
+          "value": 1
+        },
+        {
+          "label": "UY",
+          "value": 1
+        },
+        {
+          "label": "IN",
+          "value": 1
+        },
+        {
+          "label": "KW",
+          "value": 1
+        },
+        {
+          "label": "GT",
+          "value": 1
+        },
+        {
+          "label": "TH",
+          "value": 1
+        },
+        {
+          "label": "PE",
+          "value": 1
+        },
+        {
+          "label": "CY",
+          "value": 1
+        }
+      ],
+      "city": [
+        {
+          "label": "São Paulo, São Paulo (state)",
+          "value": 98
+        },
+        {
+          "label": "Curitiba, Paraná",
+          "value": 51
+        },
+        {
+          "label": "Goiânia, Goiás",
+          "value": 38
+        },
+        {
+          "label": "Rio de Janeiro, Rio de Janeiro (state)",
+          "value": 25
+        },
+        {
+          "label": "João Pessoa, Paraíba",
+          "value": 19
+        },
+        {
+          "label": "São José dos Pinhais, Paraná",
+          "value": 18
+        },
+        {
+          "label": "Fortaleza, Ceará",
+          "value": 17
+        },
+        {
+          "label": "Belo Horizonte, Minas Gerais",
+          "value": 17
+        },
+        {
+          "label": "Osasco, São Paulo (state)",
+          "value": 13
+        },
+        {
+          "label": "São Bernardo do Campo, São Paulo (state)",
+          "value": 13
+        },
+        {
+          "label": "Buenos Aires, Ciudad Autónoma de Buenos Aires",
+          "value": 12
+        },
+        {
+          "label": "Guarulhos, São Paulo (state)",
+          "value": 12
+        },
+        {
+          "label": "Recife, Pernambuco",
+          "value": 11
+        },
+        {
+          "label": "Porto Alegre, Rio Grande do Sul",
+          "value": 10
+        },
+        {
+          "label": "Salvador, Bahia",
+          "value": 10
+        },
+        {
+          "label": "Santo André, São Paulo (state)",
+          "value": 10
+        },
+        {
+          "label": "Aparecida de Goiânia, Goiás",
+          "value": 9
+        },
+        {
+          "label": "Natal, Rio Grande do Norte",
+          "value": 9
+        },
+        {
+          "label": "Pinhais, Paraná",
+          "value": 9
+        },
+        {
+          "label": "Londrina, Paraná",
+          "value": 8
+        },
+        {
+          "label": "São José, Santa Catarina",
+          "value": 8
+        },
+        {
+          "label": "Caxias do Sul, Rio Grande do Sul",
+          "value": 8
+        },
+        {
+          "label": "Maringá, Paraná",
+          "value": 8
+        },
+        {
+          "label": "Joinville, Santa Catarina",
+          "value": 8
+        },
+        {
+          "label": "Taguatinga, Federal District",
+          "value": 8
+        },
+        {
+          "label": "São José dos Campos, São Paulo (state)",
+          "value": 7
+        },
+        {
+          "label": "Almirante Tamandaré, Paraná",
+          "value": 7
+        },
+        {
+          "label": "Campo Grande, Mato Grosso do Sul",
+          "value": 7
+        },
+        {
+          "label": "Gravataí, Rio Grande do Sul",
+          "value": 7
+        },
+        {
+          "label": "Mauá, São Paulo (state)",
+          "value": 7
+        },
+        {
+          "label": "Jaboatão dos Guararapes, Pernambuco",
+          "value": 7
+        },
+        {
+          "label": "Fazenda Rio Grande, Paraná",
+          "value": 7
+        },
+        {
+          "label": "Contagem, Minas Gerais",
+          "value": 6
+        },
+        {
+          "label": "Araucária, Paraná",
+          "value": 6
+        },
+        {
+          "label": "Feira de Santana, Bahia",
+          "value": 6
+        },
+        {
+          "label": "Piraquara, Paraná",
+          "value": 6
+        },
+        {
+          "label": "Cascavel, Paraná",
+          "value": 6
+        },
+        {
+          "label": "Florianópolis, Santa Catarina",
+          "value": 6
+        },
+        {
+          "label": "Campos dos Goytacazes, Rio de Janeiro (state)",
+          "value": 6
+        },
+        {
+          "label": "Anápolis, Goiás",
+          "value": 5
+        },
+        {
+          "label": "Brusque, Santa Catarina",
+          "value": 5
+        },
+        {
+          "label": "Santa Cruz do Sul, Rio Grande do Sul",
+          "value": 5
+        },
+        {
+          "label": "Criciúma, Santa Catarina",
+          "value": 5
+        },
+        {
+          "label": "Canoas, Rio Grande do Sul",
+          "value": 5
+        },
+        {
+          "label": "Belém, Pará",
+          "value": 5
+        }
+      ]
+    },
+    "posts": [
+      {
+        "id": "18083362703340985",
+        "date": "2026-11-10",
+        "timestamp": "2026-11-10T22:02:52+0000",
+        "media_type": "CAROUSEL_ALBUM",
+        "product_type": "FEED",
+        "username": "baslac.brasil",
+        "caption": "Agilidade ou Acabamento Premium? Na dúvida, a baslac entrega os dois! 👊\nArraste para o lado 👉 e descubra qual verniz é o parceiro ideal para a sua necessidade de hoje:\n\n⏱️ O 40-10 é a sua arma secreta para reparos rápidos. Secagem rápida que acaba com o gargalo na cabine e faz a fila andar!\n✨ O 40-40 é para aquele serviço de alto padrão. Durabilidade extrema e um brilho espelhado que vai deixar o cliente de queixo caído.\n\nTer os dois na prateleira da sua oficina é sinônimo de produtividade e lucro no bolso. 💸\n\nE aí, mestre? Qual é o seu preferido no dia a dia? Deixa aí nos comentários! 👇\n\n#baslac #VernizAutomotivo #FunilariaEPintura #RepinturaAutomotiva #Oficina #PinturaAutomotiva",
+        "permalink": "https://www.instagram.com/p/Dfk7xAZDLjQ/",
+        "thumb": "assets/thumbs/2026-11/ig_18083362703340985.jpg",
+        "views": 937,
+        "reach": 500,
+        "likes": 37,
+        "comments": 3,
+        "saves": 2,
+        "shares": 3,
+        "interactions": 50,
+        "engagement_rate": 10.0
+      },
+      {
+        "id": "18290113183293762",
+        "date": "2026-11-07",
+        "timestamp": "2026-11-07T21:04:26+0000",
+        "media_type": "VIDEO",
+        "product_type": "REELS",
+        "username": "baslac.brasil",
+        "caption": "Quer mais produtividade e menos dor de cabeça na sua oficina? 💪 A Linha 35 da baslac chegou para mudar o jogo. Com esse sistema bicapa base poliéster, você garante um acabamento top para cores lisas, metálicas e perolizadas.\n\n✨ Alto poder de cobertura 📉 Baixo consumo de material ⏱️ Flash-off rápido (só 10 minutinhos a 20°C)\nMenos material na pistola significa mais dinheiro no seu bolso. Fuja do retrabalho e sinta a diferença na prática!\n\nE aí, parceiro, já testou a Linha 35? Conta pra gente aqui nos comentários qual foi o resultado na sua oficina! 👇\n\n#baslac #Linha35 #FunilariaEPintura #RepinturaAutomotiva #Oficina",
+        "permalink": "https://www.instagram.com/reel/DfdGoF6gD41/",
+        "thumb": "assets/thumbs/2026-11/ig_18290113183293762.jpg",
+        "views": 906,
+        "reach": 676,
+        "likes": 29,
+        "comments": 0,
+        "saves": 0,
+        "shares": 6,
+        "interactions": 43,
+        "engagement_rate": 6.36,
+        "avg_watch_sec": 5.6,
+        "view_rate_3s": 30.3,
+        "reposts": 8
+      },
+      {
+        "id": "18097977395174846",
+        "date": "2026-11-30",
+        "timestamp": "2026-11-30T22:06:14+0000",
+        "media_type": "VIDEO",
+        "product_type": "REELS",
+        "username": "baslac.brasil",
+        "caption": "Do primeiro lixamento ao último detalhe… e aquele cafezinho com gosto de missão cumprida ☕🚗✨ Com baslac, cada etapa flui: preparar, aplicar, transformar 🎨 Porque a gente sabe que na oficina o ritmo não para… e a gente segue junto com você. Acompanhamos o pique da sua oficina 💫",
+        "permalink": "https://www.instagram.com/reel/DgYb_vnhzG3/",
+        "thumb": "assets/thumbs/2026-11/ig_18097977395174846.jpg",
+        "views": 822,
+        "reach": 650,
+        "likes": 28,
+        "comments": 1,
+        "saves": 2,
+        "shares": 4,
+        "interactions": 42,
+        "engagement_rate": 6.46,
+        "avg_watch_sec": 5.5,
+        "view_rate_3s": 32.5,
+        "reposts": 7
+      },
+      {
+        "id": "17908505727346120",
+        "date": "2026-11-20",
+        "timestamp": "2026-11-20T20:05:25+0000",
+        "media_type": "IMAGE",
+        "product_type": "FEED",
+        "username": "baslac.brasil",
+        "caption": "🎮 Missão 01 desbloqueada. O desafio da oficina baslac é encontrar a cor perfeita pra esse cupê. 🎨\n\nAzul metálico, vermelho perolizado ou preto brilhante? Qual você escolheria pra completar a missão?\n\n#baslac #RepinturaAutomotiva #ACorPerfeita",
+        "permalink": "https://www.instagram.com/p/Df-eRQln8ij/",
+        "thumb": "assets/thumbs/2026-11/ig_17908505727346120.jpg",
+        "views": 733,
+        "reach": 443,
+        "likes": 27,
+        "comments": 0,
+        "saves": 1,
+        "shares": 1,
+        "interactions": 37,
+        "engagement_rate": 8.35
+      },
+      {
+        "id": "17895834681683877",
+        "date": "2026-11-05",
+        "timestamp": "2026-11-05T21:06:30+0000",
+        "media_type": "VIDEO",
+        "product_type": "REELS",
+        "username": "baslac.brasil",
+        "caption": "Mais força, mais rendimento e mais lucro pra sua oficina! 🚀 A baslac ganha ainda mais força no Brasil pra acelerar a rotina da funilaria e pintura.\n\nPresente em mais de 70 países, a marca continua conquistando espaço nas oficinas brasileiras com o que você mais precisa: um sistema completo, sem enrolação na hora de aplicar e com o melhor custo-benefício do mercado. 💸\n\nCom a baslac, você garante:\n✅ Secagem rápida de verdade (que salva o dia no frio do Sul e no calorão do Centro-Oeste!)\n✅ Alto rendimento sem desperdício de material\n✅ A tecnologia e o respaldo que o mercado respeita\n\nÉ a escolha certa pra fazer o serviço render e o seu negócio faturar mais. \n\nQuer levar a sua oficina pro próximo nível? baslac: Faz sentido. 👊\n\nClica no link da bio e confere a linha completa!\n\n#baslacBrasil #FazSentido #RepinturaAutomotiva #FunilariaEPintura #PinturaAutomotiva #Oficina",
+        "permalink": "https://www.instagram.com/reel/DfX9Sh2jcLU/",
+        "thumb": "assets/thumbs/2026-11/ig_17895834681683877.jpg",
+        "views": 563,
+        "reach": 418,
+        "likes": 27,
+        "comments": 1,
+        "saves": 0,
+        "shares": 1,
+        "interactions": 32,
+        "engagement_rate": 7.66,
+        "avg_watch_sec": 6.3,
+        "view_rate_3s": 37.2,
+        "reposts": 3
+      },
+      {
+        "id": "18069192848717127",
+        "date": "2026-11-27",
+        "timestamp": "2026-11-27T20:31:21+0000",
+        "media_type": "CAROUSEL_ALBUM",
+        "product_type": "FEED",
+        "username": "baslac.brasil",
+        "caption": "Chega de gastar energia à toa! 🛑 Ligar a estufa para secar peças pequenas é atrasar a fila de carros e queimar o lucro da sua oficina.\n\nCom a dupla Primerfiller 20-24 e o novo Catalisador Ambiente 50-05 da baslac, você garante a secagem do reparo em apenas 60 minutinhos em temperatura ambiente (20°C).\n\n✅ Libera a cabine de pintura para os serviços maiores.\n✅ Zera o consumo de energia da estufa nesse processo.\n✅ Garante secagem rápida e lixamento macio.\n\nNa baslac, a gente desenvolve tecnologia pra você colocar mais dinheiro no bolso.\nJá conhecia o poder do catalisador 50-05? Deixa aí nos comentários se você prefere secar na estufa ou ao ar livre! 👇\n\n#baslac #Primerfiller2024 #Catalisador5005 #FunilariaEPintura #RepinturaAutomotiva #GestaoDeOficina #PinturaAutomotiva #Oficina",
+        "permalink": "https://www.instagram.com/p/DgQizgXFQSs/",
+        "thumb": "assets/thumbs/2026-11/ig_18069192848717127.jpg",
+        "views": 502,
+        "reach": 228,
+        "likes": 17,
+        "comments": 4,
+        "saves": 0,
+        "shares": 2,
+        "interactions": 25,
+        "engagement_rate": 10.96
+      },
+      {
+        "id": "18135345691664679",
+        "date": "2026-11-17",
+        "timestamp": "2026-11-17T21:02:51+0000",
+        "media_type": "CAROUSEL_ALBUM",
+        "product_type": "FEED",
+        "username": "baslac.brasil",
+        "caption": "A conta é simples: oficina cheia é ótimo, mas carro parado na cabine de pintura é prejuízo! 🛑\n\nSe você é dono de oficina, já percebeu que o volume de veículos não para de crescer. O problema? O espaço físico da sua estufa ou cabine continua sendo o mesmo.\n\nPara evitar o famoso gargalo na produção, especialmente em reparos de 2 a 3 peças verticais, o Verniz Rápido 40-10 (2K Panel Clear) da baslac é a sua melhor ferramenta.\n\n✅ Secagem extra-rápida (só 15 min a 60°C)\n✅ Fácil de aplicar e polir\n✅ Ideal para 2 a 3 peças e partes plásticas\n\nMenos tempo de cabine ocupada = mais carros entregues no fim do mês. 💸\n\nE aí, parceiro, como você tem lidado com o gargalo na cabine? Já testou a velocidade do 40-10? Deixa o seu comentário! 👇\n\n#baslac #Verniz4010 #FunilariaEPintura #GestaoDeOficina #PinturaAutomotiva #RepinturaAutomotiva #Oficina",
+        "permalink": "https://www.instagram.com/p/Df22dkMmGo9/",
+        "thumb": "assets/thumbs/2026-11/ig_18135345691664679.jpg",
+        "views": 376,
+        "reach": 210,
+        "likes": 5,
+        "comments": 0,
+        "saves": 0,
+        "shares": 3,
+        "interactions": 8,
+        "engagement_rate": 3.81
+      },
+      {
+        "id": "18288604342294984",
+        "date": "2026-11-13",
+        "timestamp": "2026-11-13T22:02:18+0000",
+        "media_type": "IMAGE",
+        "product_type": "FEED",
+        "username": "baslac.brasil",
+        "caption": "Dúvida na oficina no meio da correria? O baslac bot resolve no WhatsApp! 📲🤖\n\nChega de parar o serviço pra ficar caçando informação técnica ou código de cor. Agora você tem o baslac bot na palma da mão, 24 horas por dia, 7 dias por semana!\n\nDireto pelo WhatsApp, você consegue:\n✅ Consultar códigos e fórmulas pra agilizar o acerto de cor\n✅ Baixar fichas técnicas e instruções de aplicação na hora\n✅ Pegar dicas e macetes práticos pra resolver qualquer B.O. de pintura\n✅ Conhecer a linha completa baslac\n\nTudo rápido, sem burocracia e de graça, pra sua cabine não parar e a sua oficina faturar mais. 💸\n\nQuer o link direto pra começar a usar o baslac bot agora mesmo? \nComenta \"BOT\" aqui embaixo que a gente te manda no direct! 👇\n\n#baslacBrasil #baslacBot #FunilariaEPintura #LanternagemEPintura #RepinturaAutomotiva #OficinaDePintura #PinturaAutomotiva #PintorAutomotivo",
+        "permalink": "https://www.instagram.com/p/DfsqFbKFEj-/",
+        "thumb": "assets/thumbs/2026-11/ig_18288604342294984.jpg",
+        "views": 263,
+        "reach": 166,
+        "likes": 8,
+        "comments": 5,
+        "saves": 0,
+        "shares": 1,
+        "interactions": 15,
+        "engagement_rate": 9.04
+      },
+      {
+        "id": "18012615038781656",
+        "date": "2026-11-21",
+        "timestamp": "2026-11-21T10:02:53+0000",
+        "media_type": "CAROUSEL_ALBUM",
+        "product_type": "FEED",
+        "username": "baslac.brasil",
+        "caption": "A tecnologia chegou pra fazer a sua oficina render mais! 📲 A plataforma Refinity é o sistema completo da baslac pra você, dono de oficina, que quer ver o negócio crescer de verdade.\n\nChega de quebrar a cabeça pra achar a fórmula da cor ou controlar o estoque no caderninho. Com o Refinity, você garante:\n\n✅ Pesquisa de cor rápida pra agilizar aquele acerto\n✅ Controle de estoque na ponta do lápis\n✅ Capacitação e treinamentos online para toda a equipe\n✅ Suporte técnico baslac junto com você no dia a dia\n\nTudo isso num sistema só, 100% na nuvem. É mais agilidade no serviço e mais dinheiro no bolso.\n\nE aí, mestre? Já tá usando a tecnologia pra aumentar o lucro da sua oficina? Deixa aí nos comentários qual é o seu maior desafio hoje! 👇\n\n#baslac #Refinity #ControleDeEstoque #FunilariaEPintura #Oficina #RepinturaAutomotiva",
+        "permalink": "https://www.instagram.com/p/Df_-HTfpZiZ/",
+        "thumb": "assets/thumbs/2026-11/ig_18012615038781656.jpg",
+        "views": 235,
+        "reach": 103,
+        "likes": 5,
+        "comments": 0,
+        "saves": 0,
+        "shares": 2,
+        "interactions": 7,
+        "engagement_rate": 6.8
+      },
+      {
+        "id": "17908483506352498",
+        "date": "2026-11-24",
+        "timestamp": "2026-11-24T22:35:41+0000",
+        "media_type": "CAROUSEL_ALBUM",
+        "product_type": "FEED",
+        "username": "baslac.brasil",
+        "caption": "A tecnologia chegou pra fazer a sua oficina render mais! 📲 A plataforma Refinity é o sistema completo da baslac pra você, dono de oficina, que quer ver o negócio crescer de verdade.\nChega de quebrar a cabeça pra achar a fórmula da cor ou controlar o estoque no caderninho. Com o Refinity, você garante:\n\n✅ Pesquisa de cor rápida pra agilizar aquele acerto\n✅ Controle de estoque na ponta do lápis\n✅ Capacitação e treinamentos online para toda a equipe\n✅ Suporte técnico baslac junto com você no dia a dia\n\nTudo isso num sistema só, 100% na nuvem. É mais agilidade no serviço e mais dinheiro no bolso.\nE aí, mestre? Já tá usando a tecnologia pra aumentar o lucro da sua oficina? Deixa aí nos comentários qual é o seu maior desafio hoje! 👇\n\n#baslac #Refinity #ControleDeEstoque #FunilariaEPintura #Oficina #RepinturaAutomotiva",
+        "permalink": "https://www.instagram.com/p/DgJCpm_lX5r/",
+        "thumb": "assets/thumbs/2026-11/ig_17908483506352498.jpg",
+        "views": 182,
+        "reach": 94,
+        "likes": 7,
+        "comments": 0,
+        "saves": 0,
+        "shares": 1,
+        "interactions": 8,
+        "engagement_rate": 8.51
+      }
+    ]
+  },
+  "facebook": {
+    "page": {
+      "id": "104332378945263",
+      "name": "baslac",
+      "username": "baslacbrasil",
+      "global_brand_page_name": "baslac (BR)",
+      "global_followers_live": 52274
+    },
+    "summary": {
+      "followers_start": 3936,
+      "followers_end": 3934,
+      "followers_net": -2,
+      "new_followers": 0,
+      "unfollows": 2,
+      "views": 994,
+      "daily_reach_sum": 886,
+      "avg_daily_reach": 29.5,
+      "engagements": 20,
+      "page_views": 48,
+      "reactions": 4,
+      "reactions_by_type": {
+        "like": 3,
+        "love": 1
+      }
+    },
+    "daily": [
+      {
+        "date": "2026-11-01",
+        "views": 87,
+        "reach": 81,
+        "engagements": 1,
+        "page_views": 3,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-02",
+        "views": 134,
+        "reach": 106,
+        "engagements": 10,
+        "page_views": 21,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-03",
+        "views": 61,
+        "reach": 59,
+        "engagements": 1,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-04",
+        "views": 53,
+        "reach": 46,
+        "engagements": 0,
+        "page_views": 1,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-05",
+        "views": 265,
+        "reach": 253,
+        "engagements": 4,
+        "page_views": 4,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 3
+      },
+      {
+        "date": "2026-11-06",
+        "views": 20,
+        "reach": 18,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-07",
+        "views": 239,
+        "reach": 222,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-08",
+        "views": 5,
+        "reach": 4,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-09",
+        "views": 4,
+        "reach": 4,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-10",
+        "views": 15,
+        "reach": 11,
+        "engagements": 1,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-11",
+        "views": 5,
+        "reach": 3,
+        "engagements": 0,
+        "page_views": 1,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-12",
+        "views": 1,
+        "reach": 1,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-13",
+        "views": 11,
+        "reach": 10,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-14",
+        "views": 6,
+        "reach": 6,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-15",
+        "views": 2,
+        "reach": 1,
+        "engagements": 0,
+        "page_views": 2,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-16",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-17",
+        "views": 3,
+        "reach": 2,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-18",
+        "views": 1,
+        "reach": 1,
+        "engagements": 0,
+        "page_views": 2,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-19",
+        "views": 4,
+        "reach": 3,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-20",
+        "views": 13,
+        "reach": 8,
+        "engagements": 0,
+        "page_views": 8,
+        "followers": 3935,
+        "new_followers": 0,
+        "unfollows": 1,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-21",
+        "views": 14,
+        "reach": 14,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3934,
+        "new_followers": 0,
+        "unfollows": 1,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-22",
+        "views": 5,
+        "reach": 5,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3934,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-23",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3934,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-24",
+        "views": 1,
+        "reach": 1,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3934,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-25",
+        "views": 11,
+        "reach": 11,
+        "engagements": 0,
+        "page_views": 1,
+        "followers": 3934,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-26",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 1,
+        "followers": 3934,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-27",
+        "views": 18,
+        "reach": 6,
+        "engagements": 3,
+        "page_views": 4,
+        "followers": 3934,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 1
+      },
+      {
+        "date": "2026-11-28",
+        "views": 6,
+        "reach": 4,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3934,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-29",
+        "views": 3,
+        "reach": 2,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3934,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 7,
+        "reach": 4,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3934,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      }
+    ],
+    "demographics": {
+      "country": [
+        {
+          "label": "BR",
+          "value": 3896
+        },
+        {
+          "label": "PT",
+          "value": 6
+        },
+        {
+          "label": "BO",
+          "value": 4
+        },
+        {
+          "label": "VE",
+          "value": 4
+        },
+        {
+          "label": "AR",
+          "value": 4
+        },
+        {
+          "label": "BE",
+          "value": 2
+        },
+        {
+          "label": "JP",
+          "value": 2
+        },
+        {
+          "label": "LY",
+          "value": 2
+        },
+        {
+          "label": "MY",
+          "value": 2
+        },
+        {
+          "label": "VN",
+          "value": 2
+        },
+        {
+          "label": "BD",
+          "value": 1
+        },
+        {
+          "label": "PY",
+          "value": 1
+        },
+        {
+          "label": "DZ",
+          "value": 1
+        },
+        {
+          "label": "ID",
+          "value": 1
+        },
+        {
+          "label": "US",
+          "value": 1
+        },
+        {
+          "label": "AE",
+          "value": 1
+        },
+        {
+          "label": "UY",
+          "value": 1
+        },
+        {
+          "label": "CH",
+          "value": 1
+        },
+        {
+          "label": "SY",
+          "value": 1
+        },
+        {
+          "label": "CL",
+          "value": 1
+        },
+        {
+          "label": "GR",
+          "value": 1
+        },
+        {
+          "label": "TH",
+          "value": 1
+        },
+        {
+          "label": "PE",
+          "value": 1
+        },
+        {
+          "label": "LB",
+          "value": 1
+        },
+        {
+          "label": "NL",
+          "value": 1
+        }
+      ],
+      "city": [
+        {
+          "label": "São Paulo, SP, Brazil",
+          "value": 158
+        },
+        {
+          "label": "Rio de Janeiro, RJ, Brazil",
+          "value": 129
+        },
+        {
+          "label": "Manaus, AM, Brazil",
+          "value": 81
+        },
+        {
+          "label": "Fortaleza, CE, Brazil",
+          "value": 54
+        },
+        {
+          "label": "Belém, PA, Brazil",
+          "value": 44
+        },
+        {
+          "label": "Curitiba, PR, Brazil",
+          "value": 41
+        },
+        {
+          "label": "Porto Alegre",
+          "value": 36
+        },
+        {
+          "label": "Recife, PE, Brazil",
+          "value": 34
+        },
+        {
+          "label": "Campo Grande, MS, Brazil",
+          "value": 27
+        },
+        {
+          "label": "Belo Horizonte, MG, Brazil",
+          "value": 27
+        },
+        {
+          "label": "Goiânia, GO, Brazil",
+          "value": 26
+        },
+        {
+          "label": "Salvador, BA, Brazil",
+          "value": 26
+        },
+        {
+          "label": "São Gonçalo, RJ, Brazil",
+          "value": 23
+        },
+        {
+          "label": "Pelotas, RS, Brazil",
+          "value": 21
+        },
+        {
+          "label": "Guarulhos, SP, Brazil",
+          "value": 20
+        },
+        {
+          "label": "Maceió, AL, Brazil",
+          "value": 20
+        },
+        {
+          "label": "São Luís, MA, Brazil",
+          "value": 20
+        },
+        {
+          "label": "Macapá, AP, Brazil",
+          "value": 20
+        },
+        {
+          "label": "Duque de Caxias, RJ, Brazil",
+          "value": 19
+        },
+        {
+          "label": "Joinville, SC, Brazil",
+          "value": 17
+        },
+        {
+          "label": "Santo André, SP, Brazil",
+          "value": 17
+        },
+        {
+          "label": "Caxias do Sul, RS, Brazil",
+          "value": 17
+        },
+        {
+          "label": "Boa Vista, RR, Brazil",
+          "value": 15
+        },
+        {
+          "label": "Campinas, SP, Brazil",
+          "value": 15
+        },
+        {
+          "label": "Taguatinga, DF, Brazil",
+          "value": 15
+        },
+        {
+          "label": "Ribeirão Prêto, SP, Brazil",
+          "value": 15
+        },
+        {
+          "label": "Natal, RN, Brazil",
+          "value": 15
+        },
+        {
+          "label": "Mogi das Cruzes, SP, Brazil",
+          "value": 14
+        },
+        {
+          "label": "Teresina, PI, Brazil",
+          "value": 14
+        },
+        {
+          "label": "Aracaju, SE, Brazil",
+          "value": 14
+        },
+        {
+          "label": "Ananindeua, PA, Brazil",
+          "value": 14
+        },
+        {
+          "label": "Belford Roxo, RJ, Brazil",
+          "value": 14
+        },
+        {
+          "label": "Santa Maria, RS, Brazil",
+          "value": 13
+        },
+        {
+          "label": "Sorocaba, SP, Brazil",
+          "value": 13
+        },
+        {
+          "label": "Taubaté, SP, Brazil",
+          "value": 13
+        },
+        {
+          "label": "Guarujá, SP, Brazil",
+          "value": 13
+        },
+        {
+          "label": "Petrópolis, RJ, Brazil",
+          "value": 13
+        },
+        {
+          "label": "São Leopoldo, RS, Brazil",
+          "value": 12
+        },
+        {
+          "label": "São Vicente, SP, Brazil",
+          "value": 12
+        },
+        {
+          "label": "São Bernardo do Campo, SP, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Araraquara, SP, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Feira de Santana, BA, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Jaboatão dos Guararapes, PE, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Guarapuava, PR, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Uberlândia, MG, Brazil",
+          "value": 12
+        }
+      ]
+    },
+    "posts_api": [],
+    "posts_api_available": false,
+    "posts_api_note": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+  },
+  "metricool": {
+    "imported_files": [
+      {
+        "file": "facebook-posts_2026-11-01_2026-11-30.csv",
+        "kind": "fb_posts",
+        "rows": 7
+      },
+      {
+        "file": "facebook-reels_2026-11-01_2026-11-30.csv",
+        "kind": "fb_reels",
+        "rows": 3
+      },
+      {
+        "file": "facebook-stories_2026-11-01_2026-11-30.csv",
+        "kind": "fb_stories",
+        "rows": 1
+      },
+      {
+        "file": "instagram-collabs_2026-11-01_2026-11-30.csv",
+        "kind": "ig_collabs",
+        "rows": 1
+      },
+      {
+        "file": "instagram-reels_2026-11-01_2026-11-30.csv",
+        "kind": "ig_reels_extra",
+        "rows": 3
+      },
+      {
+        "file": "instagram-stories_2026-11-01_2026-11-30.csv",
+        "kind": "ig_stories",
+        "rows": 7
+      }
+    ],
+    "ig_stories": [
+      {
+        "id": "ig_story_2026-11_07",
+        "date": "2026-11-02 08:02",
+        "type": "VIDEO",
+        "caption": "Story (video) — 2026-11-02",
+        "reach": 202,
+        "impressions": 204,
+        "replies": 3,
+        "taps_forward": 135,
+        "taps_back": 4,
+        "exits": 36,
+        "retention_pct": 82.2,
+        "permalink": "https://www.instagram.com/stories/baslac.brasil/4021476313395178246",
+        "thumb": "assets/thumbs/2026-11/ig_story_07.jpg"
+      },
+      {
+        "id": "ig_story_2026-11_04",
+        "date": "2026-11-20 08:44",
+        "type": "IMAGE",
+        "caption": "Encontre-nos aqui.",
+        "reach": 127,
+        "impressions": 129,
+        "replies": 0,
+        "taps_forward": 102,
+        "taps_back": 3,
+        "exits": 19,
+        "retention_pct": 85.0,
+        "permalink": "https://www.instagram.com/stories/baslac.brasil/4034543308350158205",
+        "thumb": "assets/thumbs/2026-11/ig_story_04.jpg"
+      },
+      {
+        "id": "ig_story_2026-11_03",
+        "date": "2026-11-20 08:45",
+        "type": "VIDEO",
+        "caption": "Encontre-nos aqui.",
+        "reach": 109,
+        "impressions": 114,
+        "replies": 1,
+        "taps_forward": 89,
+        "taps_back": 23,
+        "exits": 28,
+        "retention_pct": 74.3,
+        "permalink": "https://www.instagram.com/stories/baslac.brasil/4034543902825602899",
+        "thumb": "assets/thumbs/2026-11/ig_story_03.jpg"
+      },
+      {
+        "id": "ig_story_2026-11_06",
+        "date": "2026-11-13 06:28",
+        "type": "VIDEO",
+        "caption": "Story (video) — 2026-11-13",
+        "reach": 103,
+        "impressions": 105,
+        "replies": 2,
+        "taps_forward": 77,
+        "taps_back": 0,
+        "exits": 26,
+        "retention_pct": 74.8,
+        "permalink": "https://www.instagram.com/stories/baslac.brasil/4029401695313775227",
+        "thumb": "assets/thumbs/2026-11/ig_story_06.jpg"
+      },
+      {
+        "id": "ig_story_2026-11_02",
+        "date": "2026-11-20 17:10",
+        "type": "VIDEO",
+        "caption": "Story (video) — 2026-11-20",
+        "reach": 80,
+        "impressions": 82,
+        "replies": 0,
+        "taps_forward": 48,
+        "taps_back": 4,
+        "exits": 25,
+        "retention_pct": 68.8,
+        "permalink": "https://www.instagram.com/stories/baslac.brasil/4034798237343650721",
+        "thumb": "assets/thumbs/2026-11/ig_story_02.jpg"
+      },
+      {
+        "id": "ig_story_2026-11_01",
+        "date": "2026-11-25 08:38",
+        "type": "VIDEO",
+        "caption": "🇧🇷 Você nos encontra aqui",
+        "reach": 73,
+        "impressions": 73,
+        "replies": 0,
+        "taps_forward": 37,
+        "taps_back": 2,
+        "exits": 26,
+        "retention_pct": 64.4,
+        "permalink": "https://www.instagram.com/stories/baslac.brasil/4038164199889779936",
+        "thumb": "assets/thumbs/2026-11/ig_story_01.jpg"
+      },
+      {
+        "id": "ig_story_2026-11_05",
+        "date": "2026-11-13 21:17",
+        "type": "VIDEO",
+        "caption": "Story (video) — 2026-11-13",
+        "reach": 60,
+        "impressions": 61,
+        "replies": 1,
+        "taps_forward": 41,
+        "taps_back": 2,
+        "exits": 18,
+        "retention_pct": 70.0,
+        "permalink": "https://www.instagram.com/stories/baslac.brasil/4029848908045279688",
+        "thumb": "assets/thumbs/2026-11/ig_story_05.jpg"
+      }
+    ],
+    "ig_followers_override": null,
+    "fb_posts": [
+      {
+        "id": "fb_post_2026-11_01",
+        "date": "2026-11-27 17:30",
+        "type": "album",
+        "caption": "Chega de gastar energia à toa! 🛑 Ligar a estufa para secar peças pequenas é atrasar a fila de carros e queimar o lucro da sua oficina.\n\nCom a dupla Primerfiller 20-24 e o novo Catalisador Ambiente 50-05 da baslac, você garante a secagem do reparo em apenas 60 minutinhos em temperatura ambiente (20°C).\n\n✅ Libera a cabine de pintura para os serviços maiores.\n✅ Zera o consumo de energia da estufa nesse processo.\n✅ Garante secagem rápida e lixamento macio.\n\nNa baslac, a gente desenvolve tecnologia pra você colocar mais dinheiro no bolso.\nJá conhecia o poder do catalisador 50-05? Deixa aí nos comentários se você prefere secar na estufa ou ao ar livre! 👇\n\n#baslac #Primerfiller2024 #Catalisador5005 #FunilariaEPintura #RepinturaAutomotiva #GestaoDeOficina #PinturaAutomotiva #Oficina",
+        "reach": 59,
+        "views": 81,
+        "reactions": 1,
+        "comments": 0,
+        "shares": 0,
+        "clicks": 2,
+        "link_clicks": 0,
+        "video_views": 0,
+        "interactions": 3,
+        "engagement_rate": 5.08,
+        "permalink": "https://facebook.com/255202367263903/posts/1153260210791443",
+        "thumb": "assets/thumbs/2026-11/fb_post_01.jpg"
+      },
+      {
+        "id": "fb_post_2026-11_02",
+        "date": "2026-11-24 19:35",
+        "type": "album",
+        "caption": "A tecnologia chegou pra fazer a sua oficina render mais! 📲 A plataforma Refinity é o sistema completo da baslac pra você, dono de oficina, que quer ver o negócio crescer de verdade.\nChega de quebrar a cabeça pra achar a fórmula da cor ou controlar o estoque no caderninho. Com o Refinity, você garante:\n\n✅ Pesquisa de cor rápida pra agilizar aquele acerto\n✅ Controle de estoque na ponta do lápis\n✅ Capacitação e treinamentos online para toda a equipe\n✅ Suporte técnico baslac junto com você no dia a dia\n\nTudo isso num sistema só, 100% na nuvem. É mais agilidade no serviço e mais dinheiro no bolso.\nE aí, mestre? Já tá usando a tecnologia pra aumentar o lucro da sua oficina? Deixa aí nos comentários qual é o seu maior desafio hoje! 👇\n\n#baslac #Refinity #ControleDeEstoque #FunilariaEPintura #Oficina #RepinturaAutomotiva",
+        "reach": 67,
+        "views": 76,
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "clicks": 0,
+        "link_clicks": 0,
+        "video_views": 0,
+        "interactions": 0,
+        "engagement_rate": 0.0,
+        "permalink": "https://facebook.com/255202367263903/posts/1149965444454253",
+        "thumb": "assets/thumbs/2026-11/fb_post_02.jpg"
+      },
+      {
+        "id": "fb_post_2026-11_04",
+        "date": "2026-11-20 17:05",
+        "type": "photo",
+        "caption": "🎮 Missão 01 desbloqueada. O desafio da oficina baslac é encontrar a cor perfeita pra esse cupê. 🎨\n\nAzul metálico, vermelho perolizado ou preto brilhante? Qual você escolheria pra completar a missão?\n\n#baslac #RepinturaAutomotiva #ACorPerfeita",
+        "reach": 64,
+        "views": 73,
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "clicks": 0,
+        "link_clicks": 0,
+        "video_views": 0,
+        "interactions": 0,
+        "engagement_rate": 0.0,
+        "permalink": "https://facebook.com/255202367263903/posts/1145531671564297",
+        "thumb": "assets/thumbs/2026-11/fb_post_04.jpg"
+      },
+      {
+        "id": "fb_post_2026-11_03",
+        "date": "2026-11-21 07:02",
+        "type": "album",
+        "caption": "A tecnologia chegou pra fazer a sua oficina render mais! 📲 A plataforma Refinity é o sistema completo da baslac pra você, dono de oficina, que quer ver o negócio crescer de verdade.\n\nChega de quebrar a cabeça pra achar a fórmula da cor ou controlar o estoque no caderninho. Com o Refinity, você garante:\n\n✅ Pesquisa de cor rápida pra agilizar aquele acerto\n✅ Controle de estoque na ponta do lápis\n✅ Capacitação e treinamentos online para toda a equipe\n✅ Suporte técnico baslac junto com você no dia a dia\n\nTudo isso num sistema só, 100% na nuvem. É mais agilidade no serviço e mais dinheiro no bolso.\n\nE aí, mestre? Já tá usando a tecnologia pra aumentar o lucro da sua oficina? Deixa aí nos comentários qual é o seu maior desafio hoje! 👇\n\n#baslac #Refinity #ControleDeEstoque #FunilariaEPintura #Oficina #RepinturaAutomotiva",
+        "reach": 62,
+        "views": 73,
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "clicks": 0,
+        "link_clicks": 0,
+        "video_views": 0,
+        "interactions": 0,
+        "engagement_rate": 0.0,
+        "permalink": "https://facebook.com/255202367263903/posts/1146094291508035",
+        "thumb": "assets/thumbs/2026-11/fb_post_03.jpg"
+      },
+      {
+        "id": "fb_post_2026-11_05",
+        "date": "2026-11-17 18:02",
+        "type": "album",
+        "caption": "A conta é simples: oficina cheia é ótimo, mas carro parado na cabine de pintura é prejuízo! 🛑\n\nSe você é dono de oficina, já percebeu que o volume de veículos não para de crescer. O problema? O espaço físico da sua estufa ou cabine continua sendo o mesmo.\n\nPara evitar o famoso gargalo na produção, especialmente em reparos de 2 a 3 peças verticais, o Verniz Rápido 40-10 (2K Panel Clear) da baslac é a sua melhor ferramenta.\n\n✅ Secagem extra-rápida (só 15 min a 60°C)\n✅ Fácil de aplicar e polir\n✅ Ideal para 2 a 3 peças e partes plásticas\n\nMenos tempo de cabine ocupada = mais carros entregues no fim do mês. 💸\n\nE aí, parceiro, como você tem lidado com o gargalo na cabine? Já testou a velocidade do 40-10? Deixa o seu comentário! 👇\n\n#baslac #Verniz4010 #FunilariaEPintura #GestaoDeOficina #PinturaAutomotiva #RepinturaAutomotiva #Oficina",
+        "reach": 56,
+        "views": 68,
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "clicks": 0,
+        "link_clicks": 0,
+        "video_views": 0,
+        "interactions": 0,
+        "engagement_rate": 0.0,
+        "permalink": "https://facebook.com/255202367263903/posts/1142414255209372",
+        "thumb": "assets/thumbs/2026-11/fb_post_05.jpg"
+      },
+      {
+        "id": "fb_post_2026-11_07",
+        "date": "2026-11-10 19:02",
+        "type": "album",
+        "caption": "Agilidade ou Acabamento Premium? Na dúvida, a baslac entrega os dois! 👊\nArraste para o lado 👉 e descubra qual verniz é o parceiro ideal para a sua necessidade de hoje:\n\n⏱️ O 40-10 é a sua arma secreta para reparos rápidos. Secagem rápida que acaba com o gargalo na cabine e faz a fila andar!\n✨ O 40-40 é para aquele serviço de alto padrão. Durabilidade extrema e um brilho espelhado que vai deixar o cliente de queixo caído.\n\nTer os dois na prateleira da sua oficina é sinônimo de produtividade e lucro no bolso. 💸\n\nE aí, mestre? Qual é o seu preferido no dia a dia? Deixa aí nos comentários! 👇\n\n#baslac #VernizAutomotivo #FunilariaEPintura #RepinturaAutomotiva #Oficina #PinturaAutomotiva",
+        "reach": 52,
+        "views": 62,
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "clicks": 1,
+        "link_clicks": 0,
+        "video_views": 0,
+        "interactions": 1,
+        "engagement_rate": 1.92,
+        "permalink": "https://facebook.com/255202367263903/posts/1135068675943930",
+        "thumb": "assets/thumbs/2026-11/fb_post_07.jpg"
+      },
+      {
+        "id": "fb_post_2026-11_06",
+        "date": "2026-11-13 19:02",
+        "type": "photo",
+        "caption": "Dúvida na oficina no meio da correria? O baslac bot resolve no WhatsApp! 📲🤖\n\nChega de parar o serviço pra ficar caçando informação técnica ou código de cor. Agora você tem o baslac bot na palma da mão, 24 horas por dia, 7 dias por semana!\n\nDireto pelo WhatsApp, você consegue:\n✅ Consultar códigos e fórmulas pra agilizar o acerto de cor\n✅ Baixar fichas técnicas e instruções de aplicação na hora\n✅ Pegar dicas e macetes práticos pra resolver qualquer B.O. de pintura\n✅ Conhecer a linha completa baslac\n\nTudo rápido, sem burocracia e de graça, pra sua cabine não parar e a sua oficina faturar mais. 💸\n\nQuer o link direto pra começar a usar o baslac bot agora mesmo? \nComenta \"BOT\" aqui embaixo que a gente te manda no direct! 👇\n\n#baslacBrasil #baslacBot #FunilariaEPintura #LanternagemEPintura #RepinturaAutomotiva #OficinaDePintura #PinturaAutomotiva #PintorAutomotivo",
+        "reach": 50,
+        "views": 57,
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "clicks": 0,
+        "link_clicks": 0,
+        "video_views": 0,
+        "interactions": 0,
+        "engagement_rate": 0.0,
+        "permalink": "https://facebook.com/255202367263903/posts/1138389458945185",
+        "thumb": "assets/thumbs/2026-11/fb_post_06.jpg"
+      }
+    ],
+    "fb_reels": [
+      {
+        "id": "fb_reel_2026-11_02",
+        "date": "2026-11-07 18:02",
+        "type": "reel",
+        "caption": "Quer mais produtividade e menos dor de cabeça na sua oficina? 💪 A Linha 35 da baslac chegou para mudar o jogo. Com esse sistema bicapa base poliéster, você garante um acabamento top para cores lisas, metálicas e perolizadas.\n\n✨ Alto poder de cobertura 📉 Baixo consumo de material ⏱️ Flash-off rápido (só 10 minutinhos a 20°C)\nMenos material na pistola significa mais dinheiro no seu bolso. Fuja do retrabalho e sinta a diferença na prática!\n\nE aí, parceiro, já testou a Linha 35? Conta pra gente aqui nos comentários qual foi o resultado na sua oficina! 👇\n\n#baslac #Linha35 #FunilariaEPintura #RepinturaAutomotiva #Oficina",
+        "views": 265,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_watch_sec": 2.75,
+        "total_watch_sec": 729.5,
+        "engagement_rate": 0.0,
+        "permalink": "https://www.facebook.com/reel/1805615974025545/",
+        "thumb": "assets/thumbs/2026-11/fb_reel_02.jpg"
+      },
+      {
+        "id": "fb_reel_2026-11_03",
+        "date": "2026-11-05 18:05",
+        "type": "reel",
+        "caption": "Mais força, mais rendimento e mais lucro pra sua oficina! 🚀 A baslac ganha ainda mais força no Brasil pra acelerar a rotina da funilaria e pintura.\n\nPresente em mais de 70 países, a marca continua conquistando espaço nas oficinas brasileiras com o que você mais precisa: um sistema completo, sem enrolação na hora de aplicar e com o melhor custo-benefício do mercado. 💸\n\nCom a baslac, você garante:\n✅ Secagem rápida de verdade (que salva o dia no frio do Sul e no calorão do Centro-Oeste!)\n✅ Alto rendimento sem desperdício de material\n✅ A tecnologia e o respaldo que o mercado respeita\n\nÉ a escolha certa pra fazer o serviço render e o seu negócio faturar mais. \n\nQuer levar a sua oficina pro próximo nível? baslac: Faz sentido. 👊\n\nClica no link da bio e confere a linha completa!\n\n#baslacBrasil #FazSentido #RepinturaAutomotiva #FunilariaEPintura #PinturaAutomotiva #Oficina",
+        "views": 262,
+        "reach": 0,
+        "likes": 3,
+        "comments": 0,
+        "avg_watch_sec": 2.94,
+        "total_watch_sec": 771.19,
+        "engagement_rate": 0.0,
+        "permalink": "https://www.facebook.com/reel/2256892244875452/",
+        "thumb": "assets/thumbs/2026-11/fb_reel_03.jpg"
+      },
+      {
+        "id": "fb_reel_2026-11_01",
+        "date": "2026-11-30 19:04",
+        "type": "reel",
+        "caption": "Do primeiro lixamento ao último detalhe… e aquele cafezinho com gosto de missão cumprida ☕🚗✨ Com baslac, cada etapa flui: preparar, aplicar, transformar 🎨 Porque a gente sabe que na oficina o ritmo não para… e a gente segue junto com você. Acompanhamos o pique da sua oficina 💫",
+        "views": 46,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_watch_sec": 8.63,
+        "total_watch_sec": 397.13,
+        "engagement_rate": 0.0,
+        "permalink": "https://www.facebook.com/reel/1129489026555772/",
+        "thumb": "assets/thumbs/2026-11/fb_reel_01.jpg"
+      }
+    ],
+    "fb_stories": [
+      {
+        "id": "fb_story_2026-11_01",
+        "date": "2026-11-20 08:44",
+        "type": "PHOTO",
+        "thumb": "assets/thumbs/2026-11/fb_story_01.jpg"
+      }
+    ],
+    "third_party_shared": [],
+    "ig_collabs": [
+      {
+        "id": "18581742523077896",
+        "date": "2026-11-23 08:52",
+        "username": "teknocores",
+        "type": "REEL",
+        "caption": "Tecnologia e precisão em cada etapa!\n\nDa leitura da cor com o espectrofotômetro à análise da fórmula no sistema, cada detalhe faz a diferença para alcançar o resultado ideal.\n\nCom a tecnologia BASLAC | REFINITY  e a experiência dos nossos coloristas, realizamos o ajuste e a conferência da tonalidade por meio de uma chapa de teste, buscando a máxima fidelidade à cor original do veículo.\n\nTEKNOCORES | Tecnologia, experiência e qualidade na repintura automotiva.\n\n#Teknocores #BASLAC #Colorimetria #RepinturaAutomotiva #LaboratorioDeCores Espectrofotometro",
+        "views": 1374,
+        "likes": 27,
+        "comments": 1,
+        "reposts": 2,
+        "saves": 0,
+        "shares": 11,
+        "interactions": 39,
+        "permalink": "https://www.instagram.com/reel/DgFUBFDRhD7/",
+        "thumb": "assets/thumbs/2026-11/ig_collab_01.jpg"
+      }
+    ]
+  },
+  "meta_ads": {
+    "account_id": "act_1055775356819653",
+    "account_name": "Glasurit LATAM",
+    "campaign_filter": "baslac",
+    "currency": "USD",
+    "summary": {
+      "spend": 10.9,
+      "impressions": 21178,
+      "reach": 16634,
+      "frequency": 1.27,
+      "clicks": 312,
+      "link_clicks": 302,
+      "landing_page_views": 0,
+      "post_engagements": 332,
+      "ig_profile_visits": 0,
+      "ctr": 1.47,
+      "ctr_link": 1.43,
+      "cpc": 0.0349,
+      "cpc_link": 0.0361,
+      "cpm": 0.51,
+      "campaigns_count": 1,
+      "ads_count": 1
+    },
+    "campaigns": [
+      {
+        "id": "120251548098860087",
+        "name": "Nueva campaña de Tráfico - baslac BR",
+        "objective": "LINK_CLICKS",
+        "spend": 10.9,
+        "impressions": 21178,
+        "reach": 16634,
+        "frequency": 1.27,
+        "clicks": 312,
+        "link_clicks": 302,
+        "landing_page_views": 0,
+        "post_engagements": 332,
+        "ig_profile_visits": 0,
+        "cpc": 0.0349,
+        "cpc_link": 0.0361,
+        "ctr": 1.47,
+        "ctr_link": 1.43,
+        "cpm": 0.51,
+        "actions": {
+          "link_click": 302.0,
+          "post_reaction": 29.0,
+          "onsite_conversion.post_unlike": 9.0,
+          "post_engagement": 332.0,
+          "post_interaction_gross": 30.0,
+          "page_engagement": 332.0,
+          "post_interaction_net": 21.0,
+          "post": 1.0,
+          "onsite_conversion.post_net_like": 20.0
+        }
+      }
+    ],
+    "daily": [
+      {
+        "date": "2026-11-01",
+        "spend": 2.45,
+        "impressions": 4197,
+        "reach": 4081,
+        "clicks": 67,
+        "link_clicks": 66,
+        "post_engagements": 72
+      },
+      {
+        "date": "2026-11-02",
+        "spend": 2.37,
+        "impressions": 4085,
+        "reach": 3823,
+        "clicks": 82,
+        "link_clicks": 80,
+        "post_engagements": 90
+      },
+      {
+        "date": "2026-11-03",
+        "spend": 1.54,
+        "impressions": 3953,
+        "reach": 3825,
+        "clicks": 54,
+        "link_clicks": 53,
+        "post_engagements": 56
+      },
+      {
+        "date": "2026-11-04",
+        "spend": 1.57,
+        "impressions": 3172,
+        "reach": 3106,
+        "clicks": 39,
+        "link_clicks": 36,
+        "post_engagements": 39
+      },
+      {
+        "date": "2026-11-05",
+        "spend": 1.86,
+        "impressions": 3850,
+        "reach": 3777,
+        "clicks": 49,
+        "link_clicks": 46,
+        "post_engagements": 53
+      },
+      {
+        "date": "2026-11-06",
+        "spend": 1.11,
+        "impressions": 1921,
+        "reach": 1921,
+        "clicks": 21,
+        "link_clicks": 21,
+        "post_engagements": 22
+      }
+    ],
+    "ads": [
+      {
+        "id": "120251548098870087",
+        "name": "Nuevo anuncio de Tráfico",
+        "adset_name": "Nuevo conjunto de anuncios de Tráfico",
+        "campaign_name": "Nueva campaña de Tráfico - baslac BR",
+        "thumb": "assets/thumbs/2026-11/ad_120251548098870087.jpg",
+        "spend": 10.9,
+        "impressions": 21178,
+        "reach": 16634,
+        "clicks": 312,
+        "link_clicks": 302,
+        "post_engagements": 332,
+        "ctr": 1.47,
+        "ctr_link": 1.43,
+        "cpc": 0.0349,
+        "cpc_link": 0.0361,
+        "cpm": 0.51
+      }
+    ],
+    "by_age": [
+      {
+        "label": "18-24",
+        "spend": 5.48,
+        "impressions": 14313,
+        "clicks": 201,
+        "link_clicks": 197
+      },
+      {
+        "label": "25-34",
+        "spend": 1.72,
+        "impressions": 3304,
+        "clicks": 47,
+        "link_clicks": 48
+      },
+      {
+        "label": "35-44",
+        "spend": 0.93,
+        "impressions": 1168,
+        "clicks": 24,
+        "link_clicks": 22
+      },
+      {
+        "label": "45-54",
+        "spend": 0.81,
+        "impressions": 898,
+        "clicks": 6,
+        "link_clicks": 9
+      },
+      {
+        "label": "55-64",
+        "spend": 0.64,
+        "impressions": 648,
+        "clicks": 18,
+        "link_clicks": 16
+      },
+      {
+        "label": "65+",
+        "spend": 1.32,
+        "impressions": 844,
+        "clicks": 16,
+        "link_clicks": 10
+      },
+      {
+        "label": "Unknown",
+        "spend": 0.0,
+        "impressions": 3,
+        "clicks": 0,
+        "link_clicks": 0
+      }
+    ],
+    "by_region": [
+      {
+        "label": "São Paulo (state)",
+        "spend": 8.79,
+        "impressions": 16693,
+        "clicks": 239,
+        "link_clicks": 236
+      },
+      {
+        "label": "Goiás",
+        "spend": 1.47,
+        "impressions": 2908,
+        "clicks": 60,
+        "link_clicks": 52
+      },
+      {
+        "label": "Paraná",
+        "spend": 0.64,
+        "impressions": 1577,
+        "clicks": 13,
+        "link_clicks": 14
+      }
+    ],
+    "by_platform": [
+      {
+        "label": "instagram",
+        "spend": 10.44,
+        "impressions": 20806,
+        "clicks": 301,
+        "link_clicks": 292
+      },
+      {
+        "label": "facebook",
+        "spend": 0.46,
+        "impressions": 372,
+        "clicks": 11,
+        "link_clicks": 10
+      }
+    ]
+  }
+}

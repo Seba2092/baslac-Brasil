@@ -1,0 +1,1456 @@
+{
+  "month": "2026-10",
+  "start_date": "2026-10-01",
+  "end_date": "2026-10-31",
+  "fetched_at": "2026-12-22T18:22:11.178897+00:00",
+  "client": "baslac Brasil",
+  "instagram": {
+    "account": {
+      "id": "17841453657247193",
+      "username": "baslac.brasil",
+      "name": "baslac Brasil",
+      "followers_snapshot_live": 1497,
+      "follows_count": 37,
+      "media_count_total": 93
+    },
+    "summary": {
+      "views": 3823,
+      "reach": 10288,
+      "accounts_engaged": 78,
+      "total_interactions": 121,
+      "likes": 89,
+      "comments": 1,
+      "shares": 11,
+      "saves": 1,
+      "profile_views": 294,
+      "profile_links_taps": 0,
+      "new_followers": 56,
+      "unfollows": 10,
+      "net_followers": 46,
+      "posts_count": 0,
+      "reels_count": 0,
+      "engagement_rate_posts": null,
+      "engagement_rate_reels": null,
+      "avg_daily_reach": 349.2
+    },
+    "breakdowns": {
+      "views_by_type": {
+        "IGTV": 4,
+        "AD": 1021,
+        "STORY": 2508,
+        "POST": 170,
+        "CAROUSEL_CONTAINER": 34,
+        "REEL": 86
+      },
+      "views_by_follow": {
+        "FOLLOWER": 2404,
+        "NON_FOLLOWER": 1419
+      },
+      "reach_by_type": {
+        "IGTV": 3,
+        "AD": 9608,
+        "CAROUSEL_CONTAINER": 21,
+        "POST": 36,
+        "REEL": 39,
+        "STORY": 702
+      },
+      "reach_by_follow": {
+        "NON_FOLLOWER": 9766,
+        "FOLLOWER": 502
+      },
+      "interactions_by_type": {
+        "AD": 26,
+        "REEL": 3,
+        "STORY": 92
+      }
+    },
+    "daily_reach": [
+      {
+        "date": "2026-10-01",
+        "value": 1
+      },
+      {
+        "date": "2026-10-02",
+        "value": 2
+      },
+      {
+        "date": "2026-10-03",
+        "value": 0
+      },
+      {
+        "date": "2026-10-04",
+        "value": 2
+      },
+      {
+        "date": "2026-10-05",
+        "value": 1
+      },
+      {
+        "date": "2026-10-06",
+        "value": 1
+      },
+      {
+        "date": "2026-10-07",
+        "value": 0
+      },
+      {
+        "date": "2026-10-08",
+        "value": 2
+      },
+      {
+        "date": "2026-10-09",
+        "value": 2
+      },
+      {
+        "date": "2026-10-10",
+        "value": 1
+      },
+      {
+        "date": "2026-10-11",
+        "value": 1
+      },
+      {
+        "date": "2026-10-12",
+        "value": 0
+      },
+      {
+        "date": "2026-10-13",
+        "value": 1
+      },
+      {
+        "date": "2026-10-14",
+        "value": 2
+      },
+      {
+        "date": "2026-10-15",
+        "value": 0
+      },
+      {
+        "date": "2026-10-16",
+        "value": 1
+      },
+      {
+        "date": "2026-10-17",
+        "value": 4
+      },
+      {
+        "date": "2026-10-18",
+        "value": 262
+      },
+      {
+        "date": "2026-10-19",
+        "value": 23
+      },
+      {
+        "date": "2026-10-20",
+        "value": 3
+      },
+      {
+        "date": "2026-10-21",
+        "value": 0
+      },
+      {
+        "date": "2026-10-22",
+        "value": 2
+      },
+      {
+        "date": "2026-10-23",
+        "value": 173
+      },
+      {
+        "date": "2026-10-24",
+        "value": 223
+      },
+      {
+        "date": "2026-10-25",
+        "value": 58
+      },
+      {
+        "date": "2026-10-26",
+        "value": 1
+      },
+      {
+        "date": "2026-10-27",
+        "value": 988
+      },
+      {
+        "date": "2026-10-28",
+        "value": 2863
+      },
+      {
+        "date": "2026-10-29",
+        "value": 1682
+      },
+      {
+        "date": "2026-10-30",
+        "value": 2316
+      },
+      {
+        "date": "2026-10-31",
+        "value": 2210
+      }
+    ],
+    "daily_followers": [],
+    "daily_followers_note": "(#100) (follower_count) metric only supports querying data for the last 30 days excluding the current day",
+    "demographics": {
+      "gender": [
+        {
+          "label": "M",
+          "value": 1277
+        },
+        {
+          "label": "U",
+          "value": 150
+        },
+        {
+          "label": "F",
+          "value": 59
+        }
+      ],
+      "age": [
+        {
+          "label": "35-44",
+          "value": 466
+        },
+        {
+          "label": "25-34",
+          "value": 372
+        },
+        {
+          "label": "45-54",
+          "value": 366
+        },
+        {
+          "label": "55-64",
+          "value": 166
+        },
+        {
+          "label": "65+",
+          "value": 71
+        },
+        {
+          "label": "18-24",
+          "value": 42
+        },
+        {
+          "label": "13-17",
+          "value": 3
+        }
+      ],
+      "country": [
+        {
+          "label": "BR",
+          "value": 1370
+        },
+        {
+          "label": "AR",
+          "value": 35
+        },
+        {
+          "label": "CL",
+          "value": 7
+        },
+        {
+          "label": "VE",
+          "value": 5
+        },
+        {
+          "label": "IR",
+          "value": 4
+        },
+        {
+          "label": "ES",
+          "value": 4
+        },
+        {
+          "label": "PT",
+          "value": 3
+        },
+        {
+          "label": "JP",
+          "value": 3
+        },
+        {
+          "label": "SA",
+          "value": 3
+        },
+        {
+          "label": "GB",
+          "value": 3
+        },
+        {
+          "label": "CA",
+          "value": 3
+        },
+        {
+          "label": "US",
+          "value": 3
+        },
+        {
+          "label": "IT",
+          "value": 3
+        },
+        {
+          "label": "CN",
+          "value": 3
+        },
+        {
+          "label": "CO",
+          "value": 3
+        },
+        {
+          "label": "AT",
+          "value": 3
+        },
+        {
+          "label": "DE",
+          "value": 2
+        },
+        {
+          "label": "DO",
+          "value": 2
+        },
+        {
+          "label": "LY",
+          "value": 2
+        },
+        {
+          "label": "AE",
+          "value": 2
+        },
+        {
+          "label": "MX",
+          "value": 2
+        },
+        {
+          "label": "PA",
+          "value": 2
+        },
+        {
+          "label": "AU",
+          "value": 2
+        },
+        {
+          "label": "PL",
+          "value": 2
+        },
+        {
+          "label": "BE",
+          "value": 1
+        },
+        {
+          "label": "DK",
+          "value": 1
+        },
+        {
+          "label": "FR",
+          "value": 1
+        },
+        {
+          "label": "YE",
+          "value": 1
+        },
+        {
+          "label": "UA",
+          "value": 1
+        },
+        {
+          "label": "BO",
+          "value": 1
+        },
+        {
+          "label": "SE",
+          "value": 1
+        },
+        {
+          "label": "EC",
+          "value": 1
+        },
+        {
+          "label": "UY",
+          "value": 1
+        },
+        {
+          "label": "IN",
+          "value": 1
+        },
+        {
+          "label": "KW",
+          "value": 1
+        },
+        {
+          "label": "GT",
+          "value": 1
+        },
+        {
+          "label": "TH",
+          "value": 1
+        },
+        {
+          "label": "PE",
+          "value": 1
+        },
+        {
+          "label": "CY",
+          "value": 1
+        }
+      ],
+      "city": [
+        {
+          "label": "São Paulo, São Paulo (state)",
+          "value": 98
+        },
+        {
+          "label": "Curitiba, Paraná",
+          "value": 51
+        },
+        {
+          "label": "Goiânia, Goiás",
+          "value": 38
+        },
+        {
+          "label": "Rio de Janeiro, Rio de Janeiro (state)",
+          "value": 25
+        },
+        {
+          "label": "João Pessoa, Paraíba",
+          "value": 19
+        },
+        {
+          "label": "São José dos Pinhais, Paraná",
+          "value": 18
+        },
+        {
+          "label": "Fortaleza, Ceará",
+          "value": 17
+        },
+        {
+          "label": "Belo Horizonte, Minas Gerais",
+          "value": 17
+        },
+        {
+          "label": "Osasco, São Paulo (state)",
+          "value": 13
+        },
+        {
+          "label": "São Bernardo do Campo, São Paulo (state)",
+          "value": 13
+        },
+        {
+          "label": "Buenos Aires, Ciudad Autónoma de Buenos Aires",
+          "value": 12
+        },
+        {
+          "label": "Guarulhos, São Paulo (state)",
+          "value": 12
+        },
+        {
+          "label": "Recife, Pernambuco",
+          "value": 11
+        },
+        {
+          "label": "Porto Alegre, Rio Grande do Sul",
+          "value": 10
+        },
+        {
+          "label": "Salvador, Bahia",
+          "value": 10
+        },
+        {
+          "label": "Santo André, São Paulo (state)",
+          "value": 10
+        },
+        {
+          "label": "Aparecida de Goiânia, Goiás",
+          "value": 9
+        },
+        {
+          "label": "Natal, Rio Grande do Norte",
+          "value": 9
+        },
+        {
+          "label": "Pinhais, Paraná",
+          "value": 9
+        },
+        {
+          "label": "Londrina, Paraná",
+          "value": 8
+        },
+        {
+          "label": "São José, Santa Catarina",
+          "value": 8
+        },
+        {
+          "label": "Caxias do Sul, Rio Grande do Sul",
+          "value": 8
+        },
+        {
+          "label": "Maringá, Paraná",
+          "value": 8
+        },
+        {
+          "label": "Joinville, Santa Catarina",
+          "value": 8
+        },
+        {
+          "label": "Taguatinga, Federal District",
+          "value": 8
+        },
+        {
+          "label": "São José dos Campos, São Paulo (state)",
+          "value": 7
+        },
+        {
+          "label": "Almirante Tamandaré, Paraná",
+          "value": 7
+        },
+        {
+          "label": "Campo Grande, Mato Grosso do Sul",
+          "value": 7
+        },
+        {
+          "label": "Gravataí, Rio Grande do Sul",
+          "value": 7
+        },
+        {
+          "label": "Mauá, São Paulo (state)",
+          "value": 7
+        },
+        {
+          "label": "Jaboatão dos Guararapes, Pernambuco",
+          "value": 7
+        },
+        {
+          "label": "Fazenda Rio Grande, Paraná",
+          "value": 7
+        },
+        {
+          "label": "Contagem, Minas Gerais",
+          "value": 6
+        },
+        {
+          "label": "Araucária, Paraná",
+          "value": 6
+        },
+        {
+          "label": "Feira de Santana, Bahia",
+          "value": 6
+        },
+        {
+          "label": "Piraquara, Paraná",
+          "value": 6
+        },
+        {
+          "label": "Cascavel, Paraná",
+          "value": 6
+        },
+        {
+          "label": "Florianópolis, Santa Catarina",
+          "value": 6
+        },
+        {
+          "label": "Campos dos Goytacazes, Rio de Janeiro (state)",
+          "value": 6
+        },
+        {
+          "label": "Anápolis, Goiás",
+          "value": 5
+        },
+        {
+          "label": "Brusque, Santa Catarina",
+          "value": 5
+        },
+        {
+          "label": "Santa Cruz do Sul, Rio Grande do Sul",
+          "value": 5
+        },
+        {
+          "label": "Criciúma, Santa Catarina",
+          "value": 5
+        },
+        {
+          "label": "Canoas, Rio Grande do Sul",
+          "value": 5
+        },
+        {
+          "label": "Belém, Pará",
+          "value": 5
+        }
+      ]
+    },
+    "posts": []
+  },
+  "facebook": {
+    "page": {
+      "id": "104332378945263",
+      "name": "baslac",
+      "username": "baslacbrasil",
+      "global_brand_page_name": "baslac (BR)",
+      "global_followers_live": 52274
+    },
+    "summary": {
+      "followers_start": 3936,
+      "followers_end": 3936,
+      "followers_net": 0,
+      "new_followers": 1,
+      "unfollows": 2,
+      "views": 251,
+      "daily_reach_sum": 169,
+      "avg_daily_reach": 5.5,
+      "engagements": 21,
+      "page_views": 50,
+      "reactions": 0,
+      "reactions_by_type": {}
+    },
+    "daily": [
+      {
+        "date": "2026-10-01",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 1,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-02",
+        "views": 2,
+        "reach": 1,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-03",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-04",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-05",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-06",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-07",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-08",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 1,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-09",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-10",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-11",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-12",
+        "views": 19,
+        "reach": 1,
+        "engagements": 0,
+        "page_views": 9,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-13",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-14",
+        "views": 16,
+        "reach": 5,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-15",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-16",
+        "views": 16,
+        "reach": 2,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-17",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-18",
+        "views": 24,
+        "reach": 5,
+        "engagements": 0,
+        "page_views": 3,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-19",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-20",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 1,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-21",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-22",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 1,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-23",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-24",
+        "views": 3,
+        "reach": 3,
+        "engagements": 0,
+        "page_views": 1,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-25",
+        "views": 2,
+        "reach": 1,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-26",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 0,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-27",
+        "views": 0,
+        "reach": 0,
+        "engagements": 0,
+        "page_views": 1,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-28",
+        "views": 8,
+        "reach": 8,
+        "engagements": 1,
+        "page_views": 3,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-29",
+        "views": 27,
+        "reach": 26,
+        "engagements": 10,
+        "page_views": 21,
+        "followers": 3937,
+        "new_followers": 1,
+        "unfollows": 0,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-30",
+        "views": 70,
+        "reach": 59,
+        "engagements": 7,
+        "page_views": 6,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 1,
+        "reactions": 0
+      },
+      {
+        "date": "2026-10-31",
+        "views": 64,
+        "reach": 58,
+        "engagements": 3,
+        "page_views": 3,
+        "followers": 3936,
+        "new_followers": 0,
+        "unfollows": 0,
+        "reactions": 0
+      }
+    ],
+    "demographics": {
+      "country": [
+        {
+          "label": "BR",
+          "value": 3950
+        },
+        {
+          "label": "PT",
+          "value": 6
+        },
+        {
+          "label": "BO",
+          "value": 4
+        },
+        {
+          "label": "VE",
+          "value": 4
+        },
+        {
+          "label": "AR",
+          "value": 4
+        },
+        {
+          "label": "BE",
+          "value": 2
+        },
+        {
+          "label": "JP",
+          "value": 2
+        },
+        {
+          "label": "LY",
+          "value": 2
+        },
+        {
+          "label": "MY",
+          "value": 2
+        },
+        {
+          "label": "VN",
+          "value": 2
+        },
+        {
+          "label": "BD",
+          "value": 1
+        },
+        {
+          "label": "PY",
+          "value": 1
+        },
+        {
+          "label": "DZ",
+          "value": 1
+        },
+        {
+          "label": "ID",
+          "value": 1
+        },
+        {
+          "label": "US",
+          "value": 1
+        },
+        {
+          "label": "AE",
+          "value": 1
+        },
+        {
+          "label": "UY",
+          "value": 1
+        },
+        {
+          "label": "CH",
+          "value": 1
+        },
+        {
+          "label": "SY",
+          "value": 1
+        },
+        {
+          "label": "CL",
+          "value": 1
+        },
+        {
+          "label": "GR",
+          "value": 1
+        },
+        {
+          "label": "TH",
+          "value": 1
+        },
+        {
+          "label": "PE",
+          "value": 1
+        },
+        {
+          "label": "LB",
+          "value": 1
+        },
+        {
+          "label": "NL",
+          "value": 1
+        }
+      ],
+      "city": [
+        {
+          "label": "São Paulo, SP, Brazil",
+          "value": 157
+        },
+        {
+          "label": "Rio de Janeiro, RJ, Brazil",
+          "value": 129
+        },
+        {
+          "label": "Manaus, AM, Brazil",
+          "value": 80
+        },
+        {
+          "label": "Fortaleza, CE, Brazil",
+          "value": 53
+        },
+        {
+          "label": "Belém, PA, Brazil",
+          "value": 46
+        },
+        {
+          "label": "Curitiba, PR, Brazil",
+          "value": 45
+        },
+        {
+          "label": "Recife, PE, Brazil",
+          "value": 36
+        },
+        {
+          "label": "Porto Alegre",
+          "value": 36
+        },
+        {
+          "label": "Belo Horizonte, MG, Brazil",
+          "value": 28
+        },
+        {
+          "label": "Salvador, BA, Brazil",
+          "value": 27
+        },
+        {
+          "label": "Campo Grande, MS, Brazil",
+          "value": 27
+        },
+        {
+          "label": "Goiânia, GO, Brazil",
+          "value": 26
+        },
+        {
+          "label": "São Gonçalo, RJ, Brazil",
+          "value": 23
+        },
+        {
+          "label": "Duque de Caxias, RJ, Brazil",
+          "value": 22
+        },
+        {
+          "label": "Pelotas, RS, Brazil",
+          "value": 21
+        },
+        {
+          "label": "Guarulhos, SP, Brazil",
+          "value": 21
+        },
+        {
+          "label": "Maceió, AL, Brazil",
+          "value": 20
+        },
+        {
+          "label": "São Luís, MA, Brazil",
+          "value": 19
+        },
+        {
+          "label": "Macapá, AP, Brazil",
+          "value": 19
+        },
+        {
+          "label": "Santo André, SP, Brazil",
+          "value": 17
+        },
+        {
+          "label": "Joinville, SC, Brazil",
+          "value": 17
+        },
+        {
+          "label": "Caxias do Sul, RS, Brazil",
+          "value": 17
+        },
+        {
+          "label": "Boa Vista, RR, Brazil",
+          "value": 17
+        },
+        {
+          "label": "Campinas, SP, Brazil",
+          "value": 16
+        },
+        {
+          "label": "Teresina, PI, Brazil",
+          "value": 16
+        },
+        {
+          "label": "Natal, RN, Brazil",
+          "value": 16
+        },
+        {
+          "label": "Sorocaba, SP, Brazil",
+          "value": 15
+        },
+        {
+          "label": "Ribeirão Prêto, SP, Brazil",
+          "value": 15
+        },
+        {
+          "label": "Taguatinga, DF, Brazil",
+          "value": 14
+        },
+        {
+          "label": "Belford Roxo, RJ, Brazil",
+          "value": 14
+        },
+        {
+          "label": "Mogi das Cruzes, SP, Brazil",
+          "value": 14
+        },
+        {
+          "label": "Aracaju, SE, Brazil",
+          "value": 14
+        },
+        {
+          "label": "São Leopoldo, RS, Brazil",
+          "value": 13
+        },
+        {
+          "label": "Nova Iguaçu, RJ, Brazil",
+          "value": 13
+        },
+        {
+          "label": "Petrópolis, RJ, Brazil",
+          "value": 13
+        },
+        {
+          "label": "São Bernardo do Campo, SP, Brazil",
+          "value": 13
+        },
+        {
+          "label": "Taubaté, SP, Brazil",
+          "value": 13
+        },
+        {
+          "label": "Uberlândia, MG, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Ananindeua, PA, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Jaboatão dos Guararapes, PE, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Bauru, SP, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Pôrto Velho, RO, Brazil",
+          "value": 12
+        },
+        {
+          "label": "São Vicente, SP, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Guarapuava, PR, Brazil",
+          "value": 12
+        },
+        {
+          "label": "Ponta Grossa, PR, Brazil",
+          "value": 12
+        }
+      ]
+    },
+    "posts_api": [],
+    "posts_api_available": false,
+    "posts_api_note": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+  },
+  "metricool": {
+    "imported_files": [],
+    "ig_stories": [],
+    "ig_followers_override": null,
+    "fb_posts": [],
+    "fb_reels": [],
+    "fb_stories": [],
+    "third_party_shared": []
+  },
+  "meta_ads": {
+    "account_id": "act_1055775356819653",
+    "account_name": "Glasurit LATAM",
+    "campaign_filter": "baslac",
+    "currency": "USD",
+    "summary": {
+      "spend": 8.65,
+      "impressions": 9812,
+      "reach": 8230,
+      "frequency": 1.19,
+      "clicks": 146,
+      "link_clicks": 151,
+      "landing_page_views": 0,
+      "post_engagements": 174,
+      "ig_profile_visits": 0,
+      "ctr": 1.49,
+      "ctr_link": 1.54,
+      "cpc": 0.0592,
+      "cpc_link": 0.0573,
+      "cpm": 0.88,
+      "campaigns_count": 1,
+      "ads_count": 1
+    },
+    "campaigns": [
+      {
+        "id": "120251548098860087",
+        "name": "Nueva campaña de Tráfico - baslac BR",
+        "objective": "LINK_CLICKS",
+        "spend": 8.65,
+        "impressions": 9812,
+        "reach": 8230,
+        "frequency": 1.19,
+        "clicks": 146,
+        "link_clicks": 151,
+        "landing_page_views": 0,
+        "post_engagements": 174,
+        "ig_profile_visits": 0,
+        "cpc": 0.0592,
+        "cpc_link": 0.0573,
+        "ctr": 1.49,
+        "ctr_link": 1.54,
+        "cpm": 0.88,
+        "actions": {
+          "link_click": 151.0,
+          "post_reaction": 22.0,
+          "onsite_conversion.messaging_block": 1.0,
+          "onsite_conversion.post_unlike": 7.0,
+          "post_engagement": 174.0,
+          "like": 1.0,
+          "post_interaction_gross": 23.0,
+          "page_engagement": 175.0,
+          "post_interaction_net": 16.0,
+          "onsite_conversion.post_save": 1.0,
+          "onsite_conversion.post_net_save": 1.0,
+          "onsite_conversion.post_net_like": 15.0
+        }
+      }
+    ],
+    "daily": [
+      {
+        "date": "2026-10-27",
+        "spend": 0.73,
+        "impressions": 890,
+        "reach": 878,
+        "clicks": 20,
+        "link_clicks": 21,
+        "post_engagements": 22
+      },
+      {
+        "date": "2026-10-28",
+        "spend": 1.94,
+        "impressions": 2733,
+        "reach": 2733,
+        "clicks": 39,
+        "link_clicks": 41,
+        "post_engagements": 46
+      },
+      {
+        "date": "2026-10-29",
+        "spend": 1.95,
+        "impressions": 1749,
+        "reach": 1684,
+        "clicks": 22,
+        "link_clicks": 23,
+        "post_engagements": 28
+      },
+      {
+        "date": "2026-10-30",
+        "spend": 2.21,
+        "impressions": 2289,
+        "reach": 2189,
+        "clicks": 37,
+        "link_clicks": 38,
+        "post_engagements": 45
+      },
+      {
+        "date": "2026-10-31",
+        "spend": 1.82,
+        "impressions": 2151,
+        "reach": 2107,
+        "clicks": 28,
+        "link_clicks": 28,
+        "post_engagements": 33
+      }
+    ],
+    "ads": [
+      {
+        "id": "120251548098870087",
+        "name": "Nuevo anuncio de Tráfico",
+        "adset_name": "Nuevo conjunto de anuncios de Tráfico",
+        "campaign_name": "Nueva campaña de Tráfico - baslac BR",
+        "thumb": "assets/thumbs/2026-10/ad_120251548098870087.jpg",
+        "spend": 8.65,
+        "impressions": 9812,
+        "reach": 8230,
+        "clicks": 146,
+        "link_clicks": 151,
+        "post_engagements": 174,
+        "ctr": 1.49,
+        "ctr_link": 1.54,
+        "cpc": 0.0592,
+        "cpc_link": 0.0573,
+        "cpm": 0.88
+      }
+    ],
+    "by_age": [
+      {
+        "label": "18-24",
+        "spend": 3.95,
+        "impressions": 6362,
+        "clicks": 90,
+        "link_clicks": 91
+      },
+      {
+        "label": "25-34",
+        "spend": 1.27,
+        "impressions": 1563,
+        "clicks": 21,
+        "link_clicks": 24
+      },
+      {
+        "label": "35-44",
+        "spend": 0.91,
+        "impressions": 658,
+        "clicks": 9,
+        "link_clicks": 10
+      },
+      {
+        "label": "45-54",
+        "spend": 0.67,
+        "impressions": 463,
+        "clicks": 5,
+        "link_clicks": 9
+      },
+      {
+        "label": "55-64",
+        "spend": 0.46,
+        "impressions": 333,
+        "clicks": 10,
+        "link_clicks": 7
+      },
+      {
+        "label": "65+",
+        "spend": 1.39,
+        "impressions": 433,
+        "clicks": 11,
+        "link_clicks": 10
+      }
+    ],
+    "by_region": [
+      {
+        "label": "São Paulo (state)",
+        "spend": 6.73,
+        "impressions": 7563,
+        "clicks": 107,
+        "link_clicks": 113
+      },
+      {
+        "label": "Goiás",
+        "spend": 1.23,
+        "impressions": 1497,
+        "clicks": 26,
+        "link_clicks": 27
+      },
+      {
+        "label": "Paraná",
+        "spend": 0.69,
+        "impressions": 752,
+        "clicks": 13,
+        "link_clicks": 11
+      }
+    ],
+    "by_platform": [
+      {
+        "label": "instagram",
+        "spend": 8.23,
+        "impressions": 9647,
+        "clicks": 138,
+        "link_clicks": 137
+      },
+      {
+        "label": "facebook",
+        "spend": 0.42,
+        "impressions": 165,
+        "clicks": 8,
+        "link_clicks": 14
+      }
+    ]
+  }
+}

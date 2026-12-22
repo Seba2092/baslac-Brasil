@@ -1,0 +1,79 @@
+{
+  "month": "2026-10",
+  "pt": {
+    "headline": "Mês de base sem publicações próprias no feed, sustentado por Stories e campanha ativa de Tráfego em Meta Ads",
+    "executive_summary": [
+      {
+        "title": "Orgânico em modo de manutenção",
+        "text": "Em outubro não foram publicados posts próprios no feed do Instagram (0 peças). Mesmo assim, a conta registrou 3.823 visualizações (65,6% em Stories e 26,7% via Ads), 10.288 contas alcançadas, 121 interações e +46 seguidores líquidos."
+      },
+      {
+        "title": "Meta Ads sustentou o alcance regional",
+        "text": "A campanha «Nueva campaña de Tráfico - baslac BR» investiu US$ 8,65, entregando 9.812 impressões, 8.230 pessoas alcançadas e 151 cliques no link (CTR de link de 1,54% e CPC de US$ 0,057), com 95,1% da entrega concentrada no Instagram."
+      },
+      {
+        "title": "Facebook com baixa atividade orgânica",
+        "text": "A página de Facebook somou 251 visualizações, 5,5 de alcance médio diário e 21 interações, mantendo a base estável em 3.936 seguidores (variação líquida 0)."
+      }
+    ],
+    "platform_highlights": {
+      "instagram": [
+        "Stories representaram 2.508 das 3.823 visualizações totais do mês, seguidos por anúncios (1.021).",
+        "Foram registradas 294 visitas ao perfil e saldo positivo de +46 seguidores (+56 novos / -10 saídas)."
+      ],
+      "facebook": [
+        "Base de seguidores totalmente estável em 3.936 durante o mês, com 50 visitas à página.",
+        "Não foram importados CSVs de Metricool para outubro (dados oficiais da Meta Graph API)."
+      ],
+      "meta_ads": [
+        "Distribuição por estado: São Paulo (US$ 6,73 · 113 cliques no link), Goiás (US$ 1,23 · 27 cliques) e Paraná (US$ 0,69 · 11 cliques).",
+        "Frequência de 1,19 e CPM de US$ 0,88."
+      ]
+    },
+    "strategic_steps": [
+      {
+        "priority": "Alta",
+        "title": "Retomar calendário regular de feed e Reels",
+        "action": "Reativar publicações semanais no feed (carrosséis técnicos + Reels de oficina) para aproveitar o tráfego gerado pela campanha paga e converter visitantes em seguidores."
+      }
+    ]
+  },
+  "es": {
+    "headline": "Mes base sin publicaciones propias en feed, sostenido por Historias y campaña activa de Tráfico en Meta Ads",
+    "executive_summary": [
+      {
+        "title": "Orgánico en modo mantenimiento",
+        "text": "En octubre no se publicaron piezas propias en el feed de Instagram (0 posts). Aun así, la cuenta registró 3.823 visualizaciones (65,6% en Historias y 26,7% vía Ads), 10.288 cuentas alcanzadas, 121 interacciones y +46 seguidores netos."
+      },
+      {
+        "title": "Meta Ads sostuvo el alcance regional",
+        "text": "La campaña «Nueva campaña de Tráfico - baslac BR» invirtió US$ 8,65, entregando 9.812 impresiones, 8.230 personas alcanzadas y 151 clics en el enlace (CTR de enlace de 1,54% y CPC de US$ 0,057), con 95,1% de la entrega en Instagram."
+      },
+      {
+        "title": "Facebook con baja actividad orgánica",
+        "text": "La página de Facebook sumó 251 visualizaciones, 5,5 de alcance diario promedio y 21 interacciones, manteniendo estable la base en 3.936 seguidores (variación neta 0)."
+      }
+    ],
+    "platform_highlights": {
+      "instagram": [
+        "Las Historias representaron 2.508 de las 3.823 visualizaciones totales del mes, seguidas por anuncios (1.021).",
+        "Se registraron 294 visitas al perfil y saldo positivo de +46 seguidores (+56 altas / -10 bajas)."
+      ],
+      "facebook": [
+        "Base de seguidores completamente estable en 3.936 durante el mes, con 50 visitas a la página.",
+        "No se importaron CSVs de Metricool para octubre (datos oficiales de Meta Graph API)."
+      ],
+      "meta_ads": [
+        "Distribución por estado: São Paulo (US$ 6,73 · 113 clics en enlace), Goiás (US$ 1,23 · 27 clics) y Paraná (US$ 0,69 · 11 clics).",
+        "Frecuencia de 1,19 y CPM de US$ 0,88."
+      ]
+    },
+    "strategic_steps": [
+      {
+        "priority": "Alta",
+        "title": "Retomar calendario regular de feed y Reels",
+        "action": "Reactivar publicaciones semanales en el feed (carruseles técnicos + Reels de taller) para capitalizar el tráfico generado por la campaña paga y convertir visitantes en seguidores."
+      }
+    ]
+  }
+}

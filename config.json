@@ -14,10 +14,24 @@
     "page_name": "baslac (@baslacbrasil)",
     "ig_id": "17841453657247193",
     "ig_username": "baslac.brasil",
-    "ad_account_id": "act_1055775356819653",
-    "ad_account_name": "Glasurit LATAM",
-    "ad_campaign_filter": "baslac",
-    "ad_currency": "USD"
+    "ad_accounts": [
+      {
+        "from_month": "2026-01",
+        "to_month": "2026-11",
+        "ad_account_id": "act_1055775356819653",
+        "ad_account_name": "Glasurit LATAM",
+        "campaign_filter": "baslac",
+        "currency": "USD"
+      },
+      {
+        "from_month": "2026-12",
+        "to_month": "2099-12",
+        "ad_account_id": "act_840003065861640",
+        "ad_account_name": "RFN Hub Americas Meta Ad Account",
+        "campaign_filter": "",
+        "currency": "BRL"
+      }
+    ]
   },
   "channels": {
     "instagram_organic": true,

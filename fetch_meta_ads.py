@@ -124,6 +124,25 @@ def parse_actions(actions_list) -> dict:
     return out
 
 
+def resolve_ad_account(meta_cfg: dict, month_str: str) -> dict:
+    for rule in meta_cfg.get("ad_accounts", []):
+        if rule.get("from_month", "0000-00") <= month_str <= rule.get("to_month", "9999-99"):
+            return rule
+    return {
+        "ad_account_id": meta_cfg.get("ad_account_id", ""),
+        "ad_account_name": meta_cfg.get("ad_account_name", ""),
+        "campaign_filter": meta_cfg.get("ad_campaign_filter", ""),
+        "currency": meta_cfg.get("ad_currency", "USD"),
+    }
+
+
+def extract_leads(acts: dict) -> int:
+    for k in ("lead", "onsite_conversion.lead_grouped", "onsite_web_lead", "offsite_conversion.fb_pixel_lead"):
+        if acts.get(k):
+            return int(acts[k])
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Extractor mensual Meta Ads para baslac Brasil")
     parser.add_argument("--month", required=True, help="Mes YYYY-MM (ej. 2026-11)")
@@ -143,9 +162,11 @@ def main() -> int:
         return 1
 
     base_url = f"https://graph.facebook.com/{cfg['meta']['graph_version']}"
-    act_id = cfg["meta"]["ad_account_id"]
-    camp_filter = (cfg["meta"].get("ad_campaign_filter") or "").lower().strip()
-    currency = cfg["meta"].get("ad_currency", "USD")
+    acc_rule = resolve_ad_account(cfg["meta"], month_str)
+    act_id = acc_rule["ad_account_id"]
+    act_name = acc_rule.get("ad_account_name", "")
+    camp_filter = (acc_rule.get("campaign_filter") or "").lower().strip()
+    currency = acc_rule.get("currency", "USD")
 
     month_path = BASE_DIR / "data" / "months" / f"{month_str}.json"
     if not month_path.exists():
@@ -154,7 +175,7 @@ def main() -> int:
 
     print("=" * 72)
     print(f"  BASLAC BRASIL — META ADS: {month_str} ({start_str} a {end_str})")
-    print(f"  Cuenta: {act_id} | Filtro campaña: '{camp_filter}' | Moneda: {currency}")
+    print(f"  Cuenta: {act_name} ({act_id}) | Filtro: '{camp_filter or 'TODAS'}' | Moneda: {currency}")
     print("=" * 72)
 
     filtering = []
@@ -185,6 +206,7 @@ def main() -> int:
         link_clicks = int(float(r.get("inline_link_clicks", 0) or acts.get("link_click", 0) or 0))
         lpv = int(acts.get("landing_page_view", 0))
         post_eng = int(acts.get("post_engagement", 0))
+        leads = extract_leads(acts)
         ig_visits = int(acts.get("instagram_profile_visit", 0) or acts.get("onsite_conversion.instagram_profile_visit", 0))
         campaigns.append({
             "id": r.get("campaign_id", ""),
@@ -198,6 +220,8 @@ def main() -> int:
             "link_clicks": link_clicks,
             "landing_page_views": lpv,
             "post_engagements": post_eng,
+            "leads": leads,
+            "cpl": round(spend / leads, 2) if leads > 0 else 0.0,
             "ig_profile_visits": ig_visits,
             "cpc": round(spend / clicks, 4) if clicks > 0 else 0.0,
             "cpc_link": round(spend / link_clicks, 4) if link_clicks > 0 else 0.0,
@@ -353,11 +377,12 @@ def main() -> int:
     tot_link = sum(c["link_clicks"] for c in campaigns)
     tot_lpv = sum(c["landing_page_views"] for c in campaigns)
     tot_eng = sum(c["post_engagements"] for c in campaigns)
+    tot_leads = sum(c.get("leads", 0) for c in campaigns)
     tot_ig_vis = sum(c["ig_profile_visits"] for c in campaigns)
 
     meta_ads_block = {
         "account_id": act_id,
-        "account_name": cfg["meta"].get("ad_account_name", ""),
+        "account_name": act_name,
         "campaign_filter": camp_filter,
         "currency": currency,
         "summary": {
@@ -369,6 +394,8 @@ def main() -> int:
             "link_clicks": tot_link,
             "landing_page_views": tot_lpv,
             "post_engagements": tot_eng,
+            "leads": tot_leads,
+            "cpl": round(tot_spend / tot_leads, 2) if tot_leads > 0 else 0.0,
             "ig_profile_visits": tot_ig_vis,
             "ctr": round((tot_clicks / tot_impr) * 100, 2) if tot_impr > 0 else 0.0,
             "ctr_link": round((tot_link / tot_impr) * 100, 2) if tot_impr > 0 else 0.0,

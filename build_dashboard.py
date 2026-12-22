@@ -1180,9 +1180,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       const commTotal = igFolDisplay + fbFolDisplay;
 
       document.getElementById('resumenSub').textContent = `${tr.periodOf}: ${periodTxt}`;
+      const prevCurrencyTop = (pAds && pAds.currency) || curCurrency;
+      const blendedSpendDelta = (!prev || curCurrency === prevCurrencyTop)
+        ? deltaBadge(ads.summary && ads.summary.spend, pAds && pAds.summary && pAds.summary.spend)
+        : `<span class="delta flat">${curCurrency} vs ${prevCurrencyTop}</span>`;
       document.getElementById('blendedKpis').innerHTML = [
         kpiCard(tr.blended[0], fmtNum(totalExp), `Orgânico (IG+FB): ${fmtNum(orgViews)} · Meta Ads: ${fmtNum(adsImpr)}`, deltaBadge(totalExp, prevExp)),
-        kpiCard(tr.blended[1], fmtCur((ads.summary && ads.summary.spend) || 0, curCurrency), `${fmtNum((ads.summary && ads.summary.link_clicks) || 0)} ${tr.linkClicks} · CPC: ${fmtCur((ads.summary && ads.summary.cpc_link) || 0, curCurrency, 3)}`, deltaBadge(ads.summary && ads.summary.spend, pAds && pAds.summary && pAds.summary.spend), 'ads'),
+        kpiCard(tr.blended[1], fmtCur((ads.summary && ads.summary.spend) || 0, curCurrency), `${fmtNum((ads.summary && ads.summary.link_clicks) || 0)} ${tr.linkClicks} · CPC: ${fmtCur((ads.summary && ads.summary.cpc_link) || 0, curCurrency, 3)}`, blendedSpendDelta, 'ads'),
         kpiCard(tr.blended[2], fmtNum(curInter), `IG: ${fmtNum(ig.summary.total_interactions)} · FB: ${fmtNum(fb.summary.engagements)}`, deltaBadge(curInter, prevInter)),
         kpiCard(tr.blended[3], fmtNum(commTotal), `IG: ${fmtNum(igFolDisplay)} (${fmtSigned(ig.summary.net_followers)}) · FB: ${fmtNum(fbFolDisplay)} (${fmtSigned(fb.summary.followers_net)})`, '')
       ].join('');
@@ -1190,18 +1194,25 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       // 2. META ADS
       const as = ads.summary || {};
       const pas = (pAds && pAds.summary) || {};
+      const prevCurrency = (pAds && pAds.currency) || curCurrency;
+      const sameCurrency = !prev || (curCurrency === prevCurrency);
+      const curDelta = (cVal, pVal, invertGood = false) =>
+        sameCurrency ? deltaBadge(cVal, pVal, invertGood)
+                     : `<span class="delta flat">${curCurrency} vs ${prevCurrency}</span>`;
+      const filterLbl = ads.campaign_filter ? `Filtro: "${ads.campaign_filter}"` : (LANG === 'pt' ? 'Todas as campanhas' : 'Todas las campañas');
       document.getElementById('metaAdsSub').textContent =
-        `${ads.account_name || 'Meta Ads'} (${ads.account_id || ''}) · Filtro: "${ads.campaign_filter || 'baslac'}" · ${curCurrency}`;
+        `${ads.account_name || 'Meta Ads'} (${ads.account_id || ''}) · ${filterLbl} · ${curCurrency}`;
 
+      const hasLeads = (as.leads || 0) > 0;
       document.getElementById('adsKpis').innerHTML = [
-        kpiCard(tr.adsKpis[0], fmtCur(as.spend || 0, curCurrency), `${as.campaigns_count || 0} ${tr.campaign.toLowerCase()}(s) · ${as.ads_count || 0} ${tr.ad.toLowerCase()}(s)`, deltaBadge(as.spend, pas.spend), 'ads'),
+        kpiCard(tr.adsKpis[0], fmtCur(as.spend || 0, curCurrency), `${as.campaigns_count || 0} ${tr.campaign.toLowerCase()}(s) · ${as.ads_count || 0} ${tr.ad.toLowerCase()}(s)`, curDelta(as.spend, pas.spend), 'ads'),
         kpiCard(tr.adsKpis[1], fmtNum(as.impressions || 0), `${tr.clicks} totais: ${fmtNum(as.clicks || 0)}`, deltaBadge(as.impressions, pas.impressions), 'ads'),
-        kpiCard(tr.adsKpis[2], fmtNum(as.reach || 0), `Post engagements: ${fmtNum(as.post_engagements || 0)}`, deltaBadge(as.reach, pas.reach), 'ads'),
+        kpiCard(tr.adsKpis[2], fmtNum(as.reach || 0), hasLeads ? `Leads: ${fmtNum(as.leads)} · CPL: ${fmtCur(as.cpl || 0, curCurrency)}` : `Post engagements: ${fmtNum(as.post_engagements || 0)}`, deltaBadge(as.reach, pas.reach), 'ads'),
         kpiCard(tr.adsKpis[3], fmtNum(as.frequency || 0, 2), `${tr.impressions} / ${tr.reach}`, deltaBadge(as.frequency, pas.frequency, true), 'ads'),
         kpiCard(tr.adsKpis[4], fmtNum(as.link_clicks || 0), `CTR total: ${fmtPct(as.ctr || 0)}`, deltaBadge(as.link_clicks, pas.link_clicks), 'ads'),
         kpiCard(tr.adsKpis[5], fmtPct(as.ctr_link || 0), `${tr.linkClicks} / ${tr.impressions}`, deltaBadge(as.ctr_link, pas.ctr_link), 'ads'),
-        kpiCard(tr.adsKpis[6], fmtCur(as.cpc_link || 0, curCurrency, 3), `CPC total: ${fmtCur(as.cpc || 0, curCurrency, 3)}`, deltaBadge(as.cpc_link, pas.cpc_link, true), 'ads'),
-        kpiCard(tr.adsKpis[7], fmtCur(as.cpm || 0, curCurrency, 2), `${tr.spend} / 1.000 ${tr.impressions.toLowerCase()}`, deltaBadge(as.cpm, pas.cpm, true), 'ads')
+        kpiCard(tr.adsKpis[6], fmtCur(as.cpc_link || 0, curCurrency, 3), `CPC total: ${fmtCur(as.cpc || 0, curCurrency, 3)}`, curDelta(as.cpc_link, pas.cpc_link, true), 'ads'),
+        kpiCard(tr.adsKpis[7], fmtCur(as.cpm || 0, curCurrency, 2), `${tr.spend} / 1.000 ${tr.impressions.toLowerCase()}`, curDelta(as.cpm, pas.cpm, true), 'ads')
       ].join('');
 
       // Ads Daily Chart

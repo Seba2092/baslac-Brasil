@@ -321,6 +321,19 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .post-stats { margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; text-align: center; }
     .post-stats div strong { display: block; font-size: 0.9rem; color: var(--text); font-variant-numeric: tabular-nums; }
     .post-stats div span { font-size: 0.68rem; color: var(--dim); font-weight: 600; text-transform: uppercase; }
+    .post-cta {
+      margin-top: 8px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      width: 100%; padding: 7px 10px; border-radius: 8px;
+      background: var(--brand-soft); border: 1px solid #bae6fd; color: var(--brand-dark);
+      font-size: 0.76rem; font-weight: 700; transition: background 0.15s, color 0.15s;
+    }
+    .post-card:hover .post-cta { background: var(--brand); border-color: var(--brand-dark); color: #ffffff; }
+    .link-chip {
+      display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 7px;
+      background: var(--brand-soft); border: 1px solid #bae6fd; color: var(--brand-dark) !important;
+      font-size: 0.73rem; font-weight: 700; white-space: nowrap; text-decoration: none !important;
+    }
+    .link-chip:hover { background: var(--brand); color: #ffffff !important; }
 
     /* Tables */
     .table-wrap { overflow-x: auto; margin-top: 10px; }
@@ -434,7 +447,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       .chart-box { height: 200px !important; }
       .chart-box.sm { height: 175px !important; }
       footer { margin-top: 14px; padding: 12px 0 !important; background: #ffffff !important; }
-      a { color: #0f172a !important; text-decoration: none !important; }
+      a { color: #00669e !important; text-decoration: none !important; }
+      .post-cta, .link-chip { color: #00669e !important; background: #e0f2fe !important; border-color: #bae6fd !important; }
     }
   </style>
 </head>
@@ -771,6 +785,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         tDayByDay: 'Dia a dia',
         tIgTop: 'Top 3 Melhores Publicações Próprias & Menor Alcance',
         tClickIg: 'Clique para abrir no Instagram',
+        openIgCta: 'Abrir publicação no Instagram ↗',
+        openLink: 'Abrir ↗',
+        linkCol: 'Link',
         tIgTable: 'Ranking Completo de Publicações e Reels Próprios',
         tStories: 'Stories do Instagram',
         tStoriesSub: 'Ranking individual, retenção e destaque do mês (Metricool CSV + totais API)',
@@ -892,6 +909,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         tDayByDay: 'Día a día',
         tIgTop: 'Top 3 Mejores Publicaciones Propias & Menor Alcance',
         tClickIg: 'Clic para abrir en Instagram',
+        openIgCta: 'Ver publicación en Instagram ↗',
+        openLink: 'Ver ↗',
+        linkCol: 'Enlace',
         tIgTable: 'Ranking Completo de Publicaciones y Reels Propios',
         tStories: 'Historias de Instagram',
         tStoriesSub: 'Ranking individual, retención y pieza destacada del mes (Metricool CSV + totales API)',
@@ -1373,7 +1393,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <div>
             <span class="type-chip album" style="margin-bottom:8px;">${tr.collabBadge} · @${esc(c.username)}</span>
             <p style="font-size:0.84rem;color:var(--text-body);margin-bottom:10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;">${esc(c.caption)}</p>
-            <div style="font-size:0.75rem;color:var(--muted);margin-bottom:12px;">${tr.publishedOn} ${esc(c.date)} · <a href="${esc(c.permalink)}" target="_blank" rel="noopener">${tr.clickIg || 'Instagram ↗'}</a></div>
+            <div style="font-size:0.75rem;color:var(--muted);margin-bottom:12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;"><span>${tr.publishedOn} ${esc(c.date)}</span>${c.permalink ? `<a href="${esc(c.permalink)}" target="_blank" rel="noopener" class="link-chip">${tr.openIgCta}</a>` : ''}</div>
             <div class="kpi-grid-4">
               <div class="card" style="padding:9px 12px;"><div class="kpi-label">${tr.views}</div><div style="font-size:1.2rem;font-weight:800;">${fmtNum(c.views)}</div></div>
               <div class="card" style="padding:9px 12px;"><div class="kpi-label">${tr.likes}</div><div style="font-size:1.2rem;font-weight:800;">${fmtNum(c.likes)}</div></div>
@@ -1409,6 +1429,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 <div><strong>${fmtNum(p.reach)}</strong><span>${tr.reach}</span></div>
                 <div><strong>${fmtPct(p.engagement_rate, 1)}</strong><span>Eng.</span></div>
               </div>
+              <div class="post-cta">${tr.openIgCta}</div>
             </div>
           </a>`;
       }).join('') : `<div class="empty-box" style="grid-column:1/-1;">${tr.noOwnPosts(fmtMonth(mKey))}</div>`;
@@ -1416,7 +1437,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       document.getElementById('igPostsCountTag').textContent = `${posts.length}`;
       document.getElementById('igPostsTable').innerHTML = posts.length ? `
         <table>
-          <thead><tr><th>${tr.post}</th><th>${tr.format}</th><th>${tr.date}</th><th class="num">Views</th><th class="num">${tr.reach}</th><th class="num">${tr.likes}</th><th class="num">${tr.comments}</th><th class="num">${tr.saves}</th><th class="num">${tr.shares}</th><th class="num">${tr.interactions}</th><th class="num">Eng. %</th></tr></thead>
+          <thead><tr><th>${tr.post}</th><th>${tr.format}</th><th>${tr.date}</th><th class="num">Views</th><th class="num">${tr.reach}</th><th class="num">${tr.likes}</th><th class="num">${tr.comments}</th><th class="num">${tr.saves}</th><th class="num">${tr.shares}</th><th class="num">${tr.interactions}</th><th class="num">Eng. %</th><th>${tr.linkCol}</th></tr></thead>
           <tbody>
             ${posts.map(p => `
               <tr>
@@ -1431,6 +1452,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 <td class="num">${fmtNum(p.shares)}</td>
                 <td class="num"><strong>${fmtNum(p.interactions)}</strong></td>
                 <td class="num" style="color:var(--brand-dark);font-weight:700;">${fmtPct(p.engagement_rate)}</td>
+                <td>${p.permalink ? `<a href="${esc(p.permalink)}" target="_blank" rel="noopener" class="link-chip">${tr.openLink}</a>` : '—'}</td>
               </tr>`).join('')}
           </tbody>
         </table>` : `<div class="empty-box">${tr.noOwnPosts(fmtMonth(mKey))}</div>`;
@@ -1533,7 +1555,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       document.getElementById('fbReelsTag').textContent = `${fbReels.length}`;
       document.getElementById('fbReelsTable').innerHTML = fbReels.length ? `
         <table>
-          <thead><tr><th>Reel</th><th>${tr.date}</th><th class="num">${tr.views}</th><th class="num">${tr.likes}</th><th class="num">${tr.comments}</th><th class="num">${tr.avgWatch}</th></tr></thead>
+          <thead><tr><th>Reel</th><th>${tr.date}</th><th class="num">${tr.views}</th><th class="num">${tr.likes}</th><th class="num">${tr.comments}</th><th class="num">${tr.avgWatch}</th><th>${tr.linkCol}</th></tr></thead>
           <tbody>
             ${fbReels.map(r => `
               <tr>
@@ -1543,6 +1565,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 <td class="num">${fmtNum(r.likes)}</td>
                 <td class="num">${fmtNum(r.comments)}</td>
                 <td class="num" style="color:var(--brand-dark);font-weight:700;">${r.avg_watch_sec !== null ? fmtNum(r.avg_watch_sec, 1) + 's' : '—'}</td>
+                <td>${r.permalink ? `<a href="${esc(r.permalink)}" target="_blank" rel="noopener" class="link-chip">${tr.openLink}</a>` : '—'}</td>
               </tr>`).join('')}
           </tbody>
         </table>` : `<div class="empty-box">${tr.noCsvFbReels(fmtMonth(mKey))}</div>`;
@@ -1552,7 +1575,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       document.getElementById('fbPostsTag').textContent = `${fbPosts.length}`;
       document.getElementById('fbPostsTable').innerHTML = fbPosts.length ? `
         <table>
-          <thead><tr><th>${tr.post}</th><th>${tr.format}</th><th>${tr.date}</th><th class="num">Views</th><th class="num">${tr.reach}</th><th class="num">${tr.likes}</th><th class="num">${tr.comments}</th><th class="num">${tr.shares}</th><th class="num">${tr.clicks}</th><th class="num">${tr.interactions}</th><th class="num">Eng. %</th></tr></thead>
+          <thead><tr><th>${tr.post}</th><th>${tr.format}</th><th>${tr.date}</th><th class="num">Views</th><th class="num">${tr.reach}</th><th class="num">${tr.likes}</th><th class="num">${tr.comments}</th><th class="num">${tr.shares}</th><th class="num">${tr.clicks}</th><th class="num">${tr.interactions}</th><th class="num">Eng. %</th><th>${tr.linkCol}</th></tr></thead>
           <tbody>
             ${fbPosts.map(p => `
               <tr>
@@ -1567,6 +1590,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 <td class="num">${fmtNum(p.clicks)}</td>
                 <td class="num"><strong>${fmtNum(p.interactions)}</strong></td>
                 <td class="num" style="color:var(--brand-dark);font-weight:700;">${fmtPct(p.engagement_rate)}</td>
+                <td>${p.permalink ? `<a href="${esc(p.permalink)}" target="_blank" rel="noopener" class="link-chip">${tr.openLink}</a>` : '—'}</td>
               </tr>`).join('')}
           </tbody>
         </table>` : `<div class="empty-box">${tr.noCsvFbPosts(fmtMonth(mKey))}</div>`;

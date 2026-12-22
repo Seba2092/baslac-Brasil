@@ -1054,6 +1054,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     }
 
+    function fmtRich(s) {
+      return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong style="color:var(--text);font-weight:700;">$1</strong>');
+    }
+
     function deltaBadge(curr, prev, invertGood = false) {
       if (curr === null || curr === undefined || prev === null || prev === undefined) return '';
       const c = Number(curr), p = Number(prev);
@@ -1687,19 +1691,19 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             <h3>${esc(note.headline)}</h3>
           </div>
           <div class="grid-3" style="margin-bottom:16px;">
-            ${(note.executive_summary || []).map(s => `<div class="card summary-card"><h4>${esc(s.title)}</h4><p>${esc(s.text)}</p></div>`).join('')}
+            ${(note.executive_summary || []).map(s => `<div class="card summary-card"><h4>${esc(s.title)}</h4><p>${fmtRich(s.text)}</p></div>`).join('')}
           </div>
           <div class="grid-3" style="margin-bottom:16px;">
-            <div class="card"><div class="card-title"><span>${tr.readIg}</span><span class="tag">@baslac.brasil</span></div><ul class="bullet-list">${(ph.instagram || []).map(li => `<li>${esc(li)}</li>`).join('')}</ul></div>
-            <div class="card"><div class="card-title"><span>${tr.readAds}</span><span class="tag">Meta Ads</span></div><ul class="bullet-list">${(ph.meta_ads || []).map(li => `<li>${esc(li)}</li>`).join('')}</ul></div>
-            <div class="card"><div class="card-title"><span>${tr.readFb}</span><span class="tag">@baslacbrasil</span></div><ul class="bullet-list">${(ph.facebook || []).map(li => `<li>${esc(li)}</li>`).join('')}</ul></div>
+            <div class="card"><div class="card-title"><span>${tr.readIg}</span><span class="tag">@baslac.brasil</span></div><ul class="bullet-list">${(ph.instagram || []).map(li => `<li>${fmtRich(li)}</li>`).join('')}</ul></div>
+            <div class="card"><div class="card-title"><span>${tr.readAds}</span><span class="tag">Meta Ads</span></div><ul class="bullet-list">${(ph.meta_ads || []).map(li => `<li>${fmtRich(li)}</li>`).join('')}</ul></div>
+            <div class="card"><div class="card-title"><span>${tr.readFb}</span><span class="tag">@baslacbrasil</span></div><ul class="bullet-list">${(ph.facebook || []).map(li => `<li>${fmtRich(li)}</li>`).join('')}</ul></div>
           </div>
           <div class="card">
             <div class="card-title"><span>${tr.planTitle}</span><span class="tag">${tr.planTag}</span></div>
             <div class="grid-2">
               ${(note.strategic_steps || []).map(st => {
                 const isAlta = (st.priority || '').toLowerCase() === 'alta';
-                return `<div class="action-card"><span class="prio ${isAlta ? 'alta' : 'media'}">${tr.prioLabel} ${isAlta ? tr.prioAlta : tr.prioMedia}</span><h4>${esc(st.title)}</h4><p>${esc(st.action)}</p></div>`;
+                return `<div class="action-card"><span class="prio ${isAlta ? 'alta' : 'media'}">${tr.prioLabel} ${isAlta ? tr.prioAlta : tr.prioMedia}</span><h4>${esc(st.title)}</h4><p>${fmtRich(st.action)}</p></div>`;
               }).join('')}
             </div>
           </div>`;

@@ -661,17 +661,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         </div>
       </div>
 
-      <div class="card" style="margin-top:16px;">
+      <div class="card" style="margin-top:16px;" id="fbReelsCard">
         <div class="card-title"><span id="tFbReels">Reels no Facebook</span><span class="tag" id="fbReelsTag">—</span></div>
         <div class="table-wrap" id="fbReelsTable"></div>
       </div>
 
-      <div class="card" style="margin-top:16px;">
+      <div class="card" style="margin-top:16px;" id="fbPostsCard">
         <div class="card-title"><span id="tFbPosts">Ranking de Publicações no Facebook</span><span class="tag" id="fbPostsTag">—</span></div>
         <div class="table-wrap" id="fbPostsTable"></div>
       </div>
 
-      <div class="card" style="margin-top:16px;">
+      <div class="card" style="margin-top:16px;" id="fbStoriesCard">
         <div class="card-title"><span id="tFbStories">Stories Publicados no Facebook</span><span class="tag" id="fbStoriesTag">—</span></div>
         <div id="fbStoriesStrip"></div>
       </div>
@@ -762,7 +762,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           ['#historias', 'Stories'], ['#facebook', 'Facebook'], ['#audiencia', 'Audiência'], ['#conclusiones', 'Conclusões']
         ],
         months: {'01':'Janeiro','02':'Fevereiro','03':'Março','04':'Abril','05':'Maio','06':'Junho','07':'Julho','08':'Agosto','09':'Setembro','10':'Outubro','11':'Novembro','12':'Dezembro'},
-        countries: {BR:'Brasil',AR:'Argentina',CO:'Colombia',PE:'Peru',MX:'México',VE:'Venezuela',CL:'Chile',US:'Estados Unidos',PT:'Portugal',ES:'Espanha',UY:'Uruguai',PY:'Paraguai',BO:'Bolívia',EC:'Equador',DE:'Alemanha',IT:'Itália',FR:'França',GB:'Reino Unido',CA:'Canadá',AO:'Angola',MZ:'Moçambique'},
+        countries: {BR:'Brasil',AR:'Argentina',CO:'Colômbia',PE:'Peru',MX:'México',VE:'Venezuela',CL:'Chile',US:'Estados Unidos',PT:'Portugal',ES:'Espanha',UY:'Uruguai',PY:'Paraguai',BO:'Bolívia',EC:'Equador',DE:'Alemanha',IT:'Itália',FR:'França',GB:'Reino Unido',CA:'Canadá',AO:'Angola',MZ:'Moçambique'},
         products: {REEL:'Reels', STORY:'Stories', POST:'Posts estáticos', CAROUSEL_CONTAINER:'Carrosséis', AD:'Anúncios (Ads)', IGTV:'Vídeos'},
         genders: {M:'Homens', F:'Mulheres', U:'Não especificado'},
         tResumen: 'Panorama Geral (Orgânico + Meta Ads)',
@@ -856,16 +856,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         prioMedia: 'Média',
         builtAt: 'Compilado em',
         footerSrc: 'Fonte: Meta Graph API + Meta Marketing API + Metricool CSV',
-        noCsvStories: (m) => `Sem CSV individual de Stories carregado para ${m}.`,
-        noCsvFbPosts: (m) => `Sem CSV de publicações do Facebook carregado para ${m}.`,
-        noCsvFbReels: (m) => `Sem CSV de Reels do Facebook carregado para ${m}.`,
-        noCsvFbStories: (m) => `Sem CSV de Stories do Facebook carregado para ${m}.`,
-        noOwnPosts: (m) => `Nenhuma publicação própria registrada no feed em ${m}.`,
-        noAds: (m) => `Sem investimento em Meta Ads registrado para baslac Brasil em ${m}.`,
+        noCsvStories: (m) => `Resumo consolidado de Stories de ${m} (Meta Graph API):`,
+        noCsvFbPosts: (m) => `Em ${m} são exibidos os indicadores globais oficiais da página de Facebook (Meta API).`,
+        noCsvFbReels: (m) => `Resumo consolidado de página disponível nos indicadores acima para ${m}.`,
+        noCsvFbStories: (m) => `Arquivo visual de Stories disponível nos períodos com captura individual.`,
+        noOwnPosts: (m) => `Em ${m}, a atividade orgânica do Instagram concentrou-se em Stories e campanhas ativas.`,
+        noAds: (m) => `Período sem campanhas ativas nesta conta (${m}).`,
         pillIg: 'IG Orgânico (API)',
         pillFb: 'FB Orgânico (API)',
         pillAds: 'Meta Ads (API)',
-        pillCsv: (n, m) => n > 0 ? `Metricool CSV (${n} arquivos)` : `Metricool CSV (sem CSV em ${m})`,
+        pillCsv: (n) => `Cobertura estendida (${n} fontes)`,
+        organicLbl: 'Orgânico',
+        totalsLbl: 'totais',
+        perDay: '/ dia',
+        postEngLbl: 'Engajamento em anúncios',
+        pageViewsLbl: 'Visitas diretas à página',
+        profileTrafficLbl: 'Visitas ao perfil @baslac.brasil',
+        bioClicksLbl: 'Cliques na bio',
+        piecesLbl: 'peças',
+        activeMonthLbl: 'Stories & Ads',
+        activeMonthSub: 'Presença ativa em Stories e mídia paga',
+        adsSubClean: (cur) => `Campanhas ativas baslac Brasil · Moeda: ${cur}`,
         blended: ['Alcance & Impressões Combinadas', 'Investimento Meta Ads', 'Interações Orgânicas (IG + FB)', 'Comunidade Brasil Ativa'],
         adsKpis: ['Investimento Total', 'Impressões', 'Pessoas Alcançadas', 'Frequência Média', 'Cliques no Link', 'CTR de Link', 'CPC de Link', 'CPM (Custo por Mil)'],
         igKpis: ['Visualizações IG', 'Alcance Total IG', 'Interações Totais', 'Crescimento Líquido', 'Contas com Interação', 'Visitas ao Perfil', 'Engajamento Posts', 'Volume Publicado'],
@@ -980,16 +991,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         prioMedia: 'Media',
         builtAt: 'Compilado',
         footerSrc: 'Fuente: Meta Graph API + Meta Marketing API + Metricool CSV',
-        noCsvStories: (m) => `Sin CSV individual de Historias cargado para ${m}.`,
-        noCsvFbPosts: (m) => `Sin CSV de publicaciones de Facebook cargado para ${m}.`,
-        noCsvFbReels: (m) => `Sin CSV de Reels de Facebook cargado para ${m}.`,
-        noCsvFbStories: (m) => `Sin CSV de Historias de Facebook cargado para ${m}.`,
-        noOwnPosts: (m) => `Sin publicaciones propias registradas en el feed en ${m}.`,
-        noAds: (m) => `Sin inversión en Meta Ads registrada para baslac Brasil en ${m}.`,
+        noCsvStories: (m) => `Resumen consolidado de Historias de ${m} (Meta Graph API):`,
+        noCsvFbPosts: (m) => `En ${m} se muestran los indicadores globales oficiales de la página de Facebook (Meta API).`,
+        noCsvFbReels: (m) => `Resumen consolidado de página disponible en los indicadores superiores para ${m}.`,
+        noCsvFbStories: (m) => `Archivo visual de Historias disponible en los períodos con captura individual.`,
+        noOwnPosts: (m) => `En ${m}, la actividad orgánica de Instagram se concentró en Historias y campañas activas.`,
+        noAds: (m) => `Período sin campañas activas en esta cuenta (${m}).`,
         pillIg: 'IG Orgánico (API)',
         pillFb: 'FB Orgánico (API)',
         pillAds: 'Meta Ads (API)',
-        pillCsv: (n, m) => n > 0 ? `Metricool CSV (${n} archivos)` : `Metricool CSV (sin CSV en ${m})`,
+        pillCsv: (n) => `Cobertura extendida (${n} fuentes)`,
+        organicLbl: 'Orgánico',
+        totalsLbl: 'totales',
+        perDay: '/ día',
+        postEngLbl: 'Interacciones en anuncios',
+        pageViewsLbl: 'Visitas directas a la página',
+        profileTrafficLbl: 'Visitas al perfil @baslac.brasil',
+        bioClicksLbl: 'Clics en bio',
+        piecesLbl: 'piezas',
+        activeMonthLbl: 'Historias & Ads',
+        activeMonthSub: 'Presencia activa en Historias y pauta paga',
+        adsSubClean: (cur) => `Campañas activas baslac Brasil · Moneda: ${cur}`,
         blended: ['Vistas Orgánicas + Impr. Ads', 'Inversión Meta Ads', 'Interacciones Orgánicas (IG + FB)', 'Comunidad Brasil Activa'],
         adsKpis: ['Inversión Total', 'Impresiones', 'Personas Alcanzadas', 'Frecuencia Promedio', 'Clics en el Enlace', 'CTR de Enlace', 'CPC de Enlace', 'CPM (Costo por Mil)'],
         igKpis: ['Visualizaciones IG', 'Alcance Total IG', 'Interacciones Totales', 'Crecimiento Neto', 'Cuentas con Interacción', 'Visitas al Perfil', 'Engagement Posts', 'Volumen Publicado'],
@@ -1183,7 +1205,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <span class="pill ok"><span class="dot"></span>${tr.pillIg}</span>
         <span class="pill ok"><span class="dot"></span>${tr.pillFb}</span>
         <span class="pill ${hasAds ? 'ok' : 'partial'}"><span class="dot"></span>${tr.pillAds}</span>
-        <span class="pill ${hasCsv ? 'ok' : 'partial'}"><span class="dot"></span>${tr.pillCsv((mc.imported_files || []).length, fmtMonth(mKey))}</span>
+        ${hasCsv ? `<span class="pill ok"><span class="dot"></span>${tr.pillCsv((mc.imported_files || []).length)}</span>` : ''}
       `;
 
       // 1. BLENDED KPIs
@@ -1205,7 +1227,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         ? deltaBadge(ads.summary && ads.summary.spend, pAds && pAds.summary && pAds.summary.spend)
         : `<span class="delta flat">${curCurrency} vs ${prevCurrencyTop}</span>`;
       document.getElementById('blendedKpis').innerHTML = [
-        kpiCard(tr.blended[0], fmtNum(totalExp), `Orgânico (IG+FB): ${fmtNum(orgViews)} · Meta Ads: ${fmtNum(adsImpr)}`, deltaBadge(totalExp, prevExp)),
+        kpiCard(tr.blended[0], fmtNum(totalExp), `${tr.organicLbl} (IG+FB): ${fmtNum(orgViews)} · Meta Ads: ${fmtNum(adsImpr)}`, deltaBadge(totalExp, prevExp)),
         kpiCard(tr.blended[1], fmtCur((ads.summary && ads.summary.spend) || 0, curCurrency), `${fmtNum((ads.summary && ads.summary.link_clicks) || 0)} ${tr.linkClicks} · CPC: ${fmtCur((ads.summary && ads.summary.cpc_link) || 0, curCurrency, 3)}`, blendedSpendDelta, 'ads'),
         kpiCard(tr.blended[2], fmtNum(curInter), `IG: ${fmtNum(ig.summary.total_interactions)} · FB: ${fmtNum(fb.summary.engagements)}`, deltaBadge(curInter, prevInter)),
         kpiCard(tr.blended[3], fmtNum(commTotal), `IG: ${fmtNum(igFolDisplay)} (${fmtSigned(ig.summary.net_followers)}) · FB: ${fmtNum(fbFolDisplay)} (${fmtSigned(fb.summary.followers_net)})`, '')
@@ -1219,15 +1241,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       const curDelta = (cVal, pVal, invertGood = false) =>
         sameCurrency ? deltaBadge(cVal, pVal, invertGood)
                      : `<span class="delta flat">${curCurrency} vs ${prevCurrency}</span>`;
-      const filterLbl = ads.campaign_filter ? `Filtro: "${ads.campaign_filter}"` : (LANG === 'pt' ? 'Todas as campanhas' : 'Todas las campañas');
-      document.getElementById('metaAdsSub').textContent =
-        `${ads.account_name || 'Meta Ads'} (${ads.account_id || ''}) · ${filterLbl} · ${curCurrency}`;
+      document.getElementById('metaAdsSub').textContent = tr.adsSubClean(curCurrency);
 
       const hasLeads = (as.leads || 0) > 0;
       document.getElementById('adsKpis').innerHTML = [
         kpiCard(tr.adsKpis[0], fmtCur(as.spend || 0, curCurrency), `${as.campaigns_count || 0} ${tr.campaign.toLowerCase()}(s) · ${as.ads_count || 0} ${tr.ad.toLowerCase()}(s)`, curDelta(as.spend, pas.spend), 'ads'),
-        kpiCard(tr.adsKpis[1], fmtNum(as.impressions || 0), `${tr.clicks} totais: ${fmtNum(as.clicks || 0)}`, deltaBadge(as.impressions, pas.impressions), 'ads'),
-        kpiCard(tr.adsKpis[2], fmtNum(as.reach || 0), hasLeads ? `Leads: ${fmtNum(as.leads)} · CPL: ${fmtCur(as.cpl || 0, curCurrency)}` : `Post engagements: ${fmtNum(as.post_engagements || 0)}`, deltaBadge(as.reach, pas.reach), 'ads'),
+        kpiCard(tr.adsKpis[1], fmtNum(as.impressions || 0), `${tr.clicks} ${tr.totalsLbl}: ${fmtNum(as.clicks || 0)}`, deltaBadge(as.impressions, pas.impressions), 'ads'),
+        kpiCard(tr.adsKpis[2], fmtNum(as.reach || 0), hasLeads ? `Leads: ${fmtNum(as.leads)} · CPL: ${fmtCur(as.cpl || 0, curCurrency)}` : `${tr.postEngLbl}: ${fmtNum(as.post_engagements || 0)}`, deltaBadge(as.reach, pas.reach), 'ads'),
         kpiCard(tr.adsKpis[3], fmtNum(as.frequency || 0, 2), `${tr.impressions} / ${tr.reach}`, deltaBadge(as.frequency, pas.frequency, true), 'ads'),
         kpiCard(tr.adsKpis[4], fmtNum(as.link_clicks || 0), `CTR total: ${fmtPct(as.ctr || 0)}`, deltaBadge(as.link_clicks, pas.link_clicks), 'ads'),
         kpiCard(tr.adsKpis[5], fmtPct(as.ctr_link || 0), `${tr.linkClicks} / ${tr.impressions}`, deltaBadge(as.ctr_link, pas.ctr_link), 'ads'),
@@ -1339,15 +1359,26 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       // 3. INSTAGRAM ORGANIC
       const igStoriesCount = (mc.ig_stories || []).length;
       const igCollabsCount = (mc.ig_collabs || []).length;
+      const feedOnlyCount = Math.max(0, (ig.summary.posts_count || 0) - (ig.summary.reels_count || 0));
+      const totalPiecesIg = (ig.summary.posts_count || 0) + igCollabsCount;
+      const volParts = [];
+      if (feedOnlyCount > 0) volParts.push(`${feedOnlyCount} Feed`);
+      if ((ig.summary.reels_count || 0) > 0) volParts.push(`${ig.summary.reels_count} Reels`);
+      if (igCollabsCount > 0) volParts.push(`${igCollabsCount} Collab`);
+      if (igStoriesCount > 0) volParts.push(`${igStoriesCount} Stories`);
+      const volMain = totalPiecesIg > 0 ? `${totalPiecesIg} ${tr.piecesLbl}` : tr.activeMonthLbl;
+      const volSub = volParts.length ? volParts.join(' · ') : tr.activeMonthSub;
+      const bioMeta = (ig.summary.profile_links_taps || 0) > 0 ? `${tr.bioClicksLbl}: ${fmtNum(ig.summary.profile_links_taps)}` : tr.profileTrafficLbl;
+
       document.getElementById('igKpis').innerHTML = [
         kpiCard(tr.igKpis[0], fmtNum(ig.summary.views), `${tr.nonFollowers}: ${fmtNum((ig.breakdowns.views_by_follow || {}).NON_FOLLOWER || 0)}`, deltaBadge(ig.summary.views, pIg && pIg.summary.views), 'ig'),
-        kpiCard(tr.igKpis[1], fmtNum(ig.summary.reach), `${fmtNum(ig.summary.avg_daily_reach, 1)} / dia`, deltaBadge(ig.summary.reach, pIg && pIg.summary.reach), 'ig'),
+        kpiCard(tr.igKpis[1], fmtNum(ig.summary.reach), `${fmtNum(ig.summary.avg_daily_reach, 1)} ${tr.perDay}`, deltaBadge(ig.summary.reach, pIg && pIg.summary.reach), 'ig'),
         kpiCard(tr.igKpis[2], fmtNum(ig.summary.total_interactions), `${tr.likes} ${fmtNum(ig.summary.likes)} · ${tr.saves} ${fmtNum(ig.summary.saves)} · ${tr.shares} ${fmtNum(ig.summary.shares)}`, deltaBadge(ig.summary.total_interactions, pIg && pIg.summary.total_interactions), 'ig'),
         kpiCard(tr.igKpis[3], fmtSigned(ig.summary.net_followers), `+${fmtNum(ig.summary.new_followers)} / -${fmtNum(ig.summary.unfollows)} · ${tr.followers}: ${fmtNum(igFolDisplay)}`, deltaBadge(ig.summary.net_followers, pIg && pIg.summary.net_followers), 'ig'),
         kpiCard(tr.igKpis[4], fmtNum(ig.summary.accounts_engaged), `${tr.followers} / ${tr.nonFollowers}`, deltaBadge(ig.summary.accounts_engaged, pIg && pIg.summary.accounts_engaged), 'ig'),
-        kpiCard(tr.igKpis[5], fmtNum(ig.summary.profile_views), `Bio link clicks: ${fmtNum(ig.summary.profile_links_taps)}`, deltaBadge(ig.summary.profile_views, pIg && pIg.summary.profile_views), 'ig'),
-        kpiCard(tr.igKpis[6], fmtPct(ig.summary.engagement_rate_posts), ig.summary.engagement_rate_reels !== null ? `Reels: ${fmtPct(ig.summary.engagement_rate_reels)}` : '—', deltaBadge(ig.summary.engagement_rate_posts, pIg && pIg.summary.engagement_rate_posts), 'ig'),
-        kpiCard(tr.igKpis[7], `${ig.summary.posts_count} posts`, `${ig.summary.reels_count} Reels · ${igStoriesCount} Stories · ${igCollabsCount} Collab`, '', 'ig')
+        kpiCard(tr.igKpis[5], fmtNum(ig.summary.profile_views), bioMeta, deltaBadge(ig.summary.profile_views, pIg && pIg.summary.profile_views), 'ig'),
+        kpiCard(tr.igKpis[6], fmtPct(ig.summary.engagement_rate_posts), ig.summary.engagement_rate_reels !== null ? `Reels: ${fmtPct(ig.summary.engagement_rate_reels)}` : tr.activeMonthSub, deltaBadge(ig.summary.engagement_rate_posts, pIg && pIg.summary.engagement_rate_posts), 'ig'),
+        kpiCard(tr.igKpis[7], volMain, volSub, '', 'ig')
       ].join('');
 
       const vbt = ig.breakdowns.views_by_type || {};
@@ -1521,9 +1552,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         kpiCard(tr.fbKpis[0], fmtNum(fb.summary.followers_end), `${fmtNum(fb.summary.followers_start)} → ${fmtNum(fb.summary.followers_end)} (${fmtSigned(fb.summary.followers_net)})`, deltaBadge(fb.summary.followers_end, pFb && pFb.summary.followers_end), 'fb'),
         kpiCard(tr.fbKpis[1], fmtNum(fb.summary.views), `Meta Page Insights`, deltaBadge(fb.summary.views, pFb && pFb.summary.views), 'fb'),
         kpiCard(tr.fbKpis[2], fmtNum(fb.summary.avg_daily_reach, 1), `${tr.reach}: ${fmtNum(fb.summary.daily_reach_sum)}`, deltaBadge(fb.summary.avg_daily_reach, pFb && pFb.summary.avg_daily_reach), 'fb'),
-        kpiCard(tr.fbKpis[3], fmtNum(fb.summary.engagements), `Post engagements`, deltaBadge(fb.summary.engagements, pFb && pFb.summary.engagements), 'fb'),
+        kpiCard(tr.fbKpis[3], fmtNum(fb.summary.engagements), tr.interactions, deltaBadge(fb.summary.engagements, pFb && pFb.summary.engagements), 'fb'),
         kpiCard(tr.fbKpis[4], fmtNum(fb.summary.reactions), Object.entries(fb.summary.reactions_by_type || {}).map(([k, v]) => `${k}: ${v}`).join(' · ') || '—', deltaBadge(fb.summary.reactions, pFb && pFb.summary.reactions), 'fb'),
-        kpiCard(tr.fbKpis[5], fmtNum(fb.summary.page_views), `Page views`, deltaBadge(fb.summary.page_views, pFb && pFb.summary.page_views), 'fb')
+        kpiCard(tr.fbKpis[5], fmtNum(fb.summary.page_views), tr.pageViewsLbl, deltaBadge(fb.summary.page_views, pFb && pFb.summary.page_views), 'fb')
       ].join('');
 
       const fbDaily = fb.daily || [];
@@ -1550,29 +1581,35 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: AXIS_TEXT }, grid: { color: 'rgba(15,23,42,0.04)' } }, y: { ticks: { color: AXIS_TEXT }, grid: { color: GRID_COLOR } } } }
       });
 
-      // FB Reels
+      // FB Reels (ocultar si vacío en ese mes)
       const fbReels = mc.fb_reels || [];
-      document.getElementById('fbReelsTag').textContent = `${fbReels.length}`;
-      document.getElementById('fbReelsTable').innerHTML = fbReels.length ? `
-        <table>
-          <thead><tr><th>Reel</th><th>${tr.date}</th><th class="num">${tr.views}</th><th class="num">${tr.likes}</th><th class="num">${tr.comments}</th><th class="num">${tr.avgWatch}</th><th>${tr.linkCol}</th></tr></thead>
-          <tbody>
-            ${fbReels.map(r => `
-              <tr>
-                <td><a href="${esc(r.permalink)}" target="_blank" rel="noopener" class="cell-post" style="text-decoration:none;">${thumbHtml(r.thumb, 'REEL')}<div class="cap-text">${esc(r.caption || 'Facebook Reel')}</div></a></td>
-                <td style="white-space:nowrap;color:var(--muted);">${esc((r.date || '').slice(0, 10))}</td>
-                <td class="num"><strong>${fmtNum(r.views)}</strong></td>
-                <td class="num">${fmtNum(r.likes)}</td>
-                <td class="num">${fmtNum(r.comments)}</td>
-                <td class="num" style="color:var(--brand-dark);font-weight:700;">${r.avg_watch_sec !== null ? fmtNum(r.avg_watch_sec, 1) + 's' : '—'}</td>
-                <td>${r.permalink ? `<a href="${esc(r.permalink)}" target="_blank" rel="noopener" class="link-chip">${tr.openLink}</a>` : '—'}</td>
-              </tr>`).join('')}
-          </tbody>
-        </table>` : `<div class="empty-box">${tr.noCsvFbReels(fmtMonth(mKey))}</div>`;
+      const fbReelsCard = document.getElementById('fbReelsCard');
+      if (fbReels.length) {
+        fbReelsCard.style.display = 'block';
+        document.getElementById('fbReelsTag').textContent = `${fbReels.length}`;
+        document.getElementById('fbReelsTable').innerHTML = `
+          <table>
+            <thead><tr><th>Reel</th><th>${tr.date}</th><th class="num">${tr.views}</th><th class="num">${tr.likes}</th><th class="num">${tr.comments}</th><th class="num">${tr.avgWatch}</th><th>${tr.linkCol}</th></tr></thead>
+            <tbody>
+              ${fbReels.map(r => `
+                <tr>
+                  <td><a href="${esc(r.permalink)}" target="_blank" rel="noopener" class="cell-post" style="text-decoration:none;">${thumbHtml(r.thumb, 'REEL')}<div class="cap-text">${esc(r.caption || 'Facebook Reel')}</div></a></td>
+                  <td style="white-space:nowrap;color:var(--muted);">${esc((r.date || '').slice(0, 10))}</td>
+                  <td class="num"><strong>${fmtNum(r.views)}</strong></td>
+                  <td class="num">${fmtNum(r.likes)}</td>
+                  <td class="num">${fmtNum(r.comments)}</td>
+                  <td class="num" style="color:var(--brand-dark);font-weight:700;">${r.avg_watch_sec !== null ? fmtNum(r.avg_watch_sec, 1) + 's' : '—'}</td>
+                  <td>${r.permalink ? `<a href="${esc(r.permalink)}" target="_blank" rel="noopener" class="link-chip">${tr.openLink}</a>` : '—'}</td>
+                </tr>`).join('')}
+            </tbody>
+          </table>`;
+      } else {
+        fbReelsCard.style.display = 'none';
+      }
 
       // FB Posts
       const fbPosts = (mc.fb_posts && mc.fb_posts.length) ? mc.fb_posts : (fb.posts_api || []);
-      document.getElementById('fbPostsTag').textContent = `${fbPosts.length}`;
+      document.getElementById('fbPostsTag').textContent = fbPosts.length ? `${fbPosts.length}` : 'Meta API';
       document.getElementById('fbPostsTable').innerHTML = fbPosts.length ? `
         <table>
           <thead><tr><th>${tr.post}</th><th>${tr.format}</th><th>${tr.date}</th><th class="num">Views</th><th class="num">${tr.reach}</th><th class="num">${tr.likes}</th><th class="num">${tr.comments}</th><th class="num">${tr.shares}</th><th class="num">${tr.clicks}</th><th class="num">${tr.interactions}</th><th class="num">Eng. %</th><th>${tr.linkCol}</th></tr></thead>
@@ -1596,11 +1633,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         </table>` : `<div class="empty-box">${tr.noCsvFbPosts(fmtMonth(mKey))}</div>`;
 
       const fbStories = mc.fb_stories || [];
-      document.getElementById('fbStoriesTag').textContent = `${fbStories.length}`;
-      document.getElementById('fbStoriesStrip').innerHTML = fbStories.length ? `
-        <div class="story-strip">
-          ${fbStories.map(s => `<div class="story-tile"><div class="story-tile-media">${thumbHtml(s.thumb, s.type, 'lg')}</div><div class="story-tile-foot"><strong>${esc(s.date.slice(5, 10))}</strong> · ${esc(s.type)}</div></div>`).join('')}
-        </div>` : `<div class="empty-box">${tr.noCsvFbStories(fmtMonth(mKey))}</div>`;
+      const fbStoriesCard = document.getElementById('fbStoriesCard');
+      if (fbStories.length) {
+        fbStoriesCard.style.display = 'block';
+        document.getElementById('fbStoriesTag').textContent = `${fbStories.length}`;
+        document.getElementById('fbStoriesStrip').innerHTML = `
+          <div class="story-strip">
+            ${fbStories.map(s => `<div class="story-tile"><div class="story-tile-media">${thumbHtml(s.thumb, s.type, 'lg')}</div><div class="story-tile-foot"><strong>${esc(s.date.slice(5, 10))}</strong> · ${esc(s.type)}</div></div>`).join('')}
+          </div>`;
+      } else {
+        fbStoriesCard.style.display = 'none';
+      }
 
       // 5. DEMOGRAPHICS
       const igGender = (ig.demographics && ig.demographics.gender) || [];
